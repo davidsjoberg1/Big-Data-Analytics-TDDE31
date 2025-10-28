@@ -1,0 +1,1497 @@
+START AT: Wed May 21 11:18:23 AM CEST 2025
+#### HPC HADOOP WRAPPER: FORMATTING HDFS
+#### HPC HADOOP WRAPPER: RUNNING START-DFS
+#### HPC HADOOP WRAPPER: CREATE HDFS DIRECTORY STRUCTURE
+#### HPC HADOOP WRAPPER: STARTING YARN
+#### HPC HADOOP WRAPPER: HADOOP STARTUP FINISHED
+Prepare output and input directories and files...
+Running Your program...
+25/05/21 11:19:05 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+25/05/21 11:19:05 INFO DefaultNoHARMFailoverProxyProvider: Connecting to ResourceManager at n1166/10.28.11.66:8032
+25/05/21 11:19:05 INFO Configuration: resource-types.xml not found
+25/05/21 11:19:05 INFO ResourceUtils: Unable to find 'resource-types.xml'.
+25/05/21 11:19:05 INFO Client: Verifying our application has not requested more than the maximum memory capability of the cluster (8192 MB per container)
+25/05/21 11:19:05 INFO Client: Will allocate AM container, with 2432 MB memory including 384 MB overhead
+25/05/21 11:19:05 INFO Client: Setting up container launch context for our AM
+25/05/21 11:19:05 INFO Client: Setting up the launch environment for our AM container
+25/05/21 11:19:05 INFO Client: Preparing resources for our AM container
+25/05/21 11:19:05 WARN Client: Neither spark.yarn.jars nor spark.yarn.archive is set, falling back to uploading libraries under SPARK_HOME.
+25/05/21 11:19:07 INFO Client: Uploading resource file:/tmp/spark-0acbc8ab-d512-450d-8359-2675432f15c6/__spark_libs__16746279808495776611.zip -> hdfs://n1166:9000/user/x_davsj/.sparkStaging/application_1747819120663_0001/__spark_libs__16746279808495776611.zip
+25/05/21 11:19:08 INFO Client: Uploading resource file:/home/x_davsj/BDA_demo/bda3.py -> hdfs://n1166:9000/user/x_davsj/.sparkStaging/application_1747819120663_0001/bda3.py
+25/05/21 11:19:09 INFO Client: Uploading resource file:/software/sse2/tetralith_el9/manual/spark/3.5.1-hadoop3.3.6/spark-3.5.1-bin-hadoop3/python/lib/pyspark.zip -> hdfs://n1166:9000/user/x_davsj/.sparkStaging/application_1747819120663_0001/pyspark.zip
+25/05/21 11:19:09 INFO Client: Uploading resource file:/software/sse2/tetralith_el9/manual/spark/3.5.1-hadoop3.3.6/spark-3.5.1-bin-hadoop3/python/lib/py4j-0.10.9.7-src.zip -> hdfs://n1166:9000/user/x_davsj/.sparkStaging/application_1747819120663_0001/py4j-0.10.9.7-src.zip
+25/05/21 11:19:09 INFO Client: Uploading resource file:/tmp/spark-0acbc8ab-d512-450d-8359-2675432f15c6/__spark_conf__5590810294946294635.zip -> hdfs://n1166:9000/user/x_davsj/.sparkStaging/application_1747819120663_0001/__spark_conf__.zip
+25/05/21 11:19:09 INFO SecurityManager: Changing view acls to: x_davsj
+25/05/21 11:19:09 INFO SecurityManager: Changing modify acls to: x_davsj
+25/05/21 11:19:09 INFO SecurityManager: Changing view acls groups to: 
+25/05/21 11:19:09 INFO SecurityManager: Changing modify acls groups to: 
+25/05/21 11:19:09 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: x_davsj; groups with view permissions: EMPTY; users with modify permissions: x_davsj; groups with modify permissions: EMPTY
+25/05/21 11:19:10 INFO Client: Submitting application application_1747819120663_0001 to ResourceManager
+25/05/21 11:19:10 INFO YarnClientImpl: Submitted application application_1747819120663_0001
+25/05/21 11:19:11 INFO Client: Application report for application_1747819120663_0001 (state: ACCEPTED)
+25/05/21 11:19:11 INFO Client: 
+	 client token: N/A
+	 diagnostics: [Wed May 21 11:19:10 +0200 2025] Scheduler has assigned a container for AM, waiting for AM container to be launched
+	 ApplicationMaster host: N/A
+	 ApplicationMaster RPC port: -1
+	 queue: default
+	 start time: 1747819150110
+	 final status: UNDEFINED
+	 tracking URL: http://n1166:8088/proxy/application_1747819120663_0001/
+	 user: x_davsj
+25/05/21 11:19:18 INFO Client: Application report for application_1747819120663_0001 (state: RUNNING)
+25/05/21 11:19:18 INFO Client: 
+	 client token: N/A
+	 diagnostics: N/A
+	 ApplicationMaster host: n1166
+	 ApplicationMaster RPC port: 36395
+	 queue: default
+	 start time: 1747819150110
+	 final status: UNDEFINED
+	 tracking URL: http://n1166:8088/proxy/application_1747819120663_0001/
+	 user: x_davsj
+25/05/21 11:19:48 INFO Client: Application report for application_1747819120663_0001 (state: RUNNING)
+25/05/21 11:20:18 INFO Client: Application report for application_1747819120663_0001 (state: RUNNING)
+25/05/21 11:20:48 INFO Client: Application report for application_1747819120663_0001 (state: RUNNING)
+25/05/21 11:21:18 INFO Client: Application report for application_1747819120663_0001 (state: RUNNING)
+25/05/21 11:21:48 INFO Client: Application report for application_1747819120663_0001 (state: RUNNING)
+25/05/21 11:22:18 INFO Client: Application report for application_1747819120663_0001 (state: RUNNING)
+25/05/21 11:22:48 INFO Client: Application report for application_1747819120663_0001 (state: RUNNING)
+25/05/21 11:22:52 INFO Client: Application report for application_1747819120663_0001 (state: FINISHED)
+25/05/21 11:22:52 INFO Client: 
+	 client token: N/A
+	 diagnostics: N/A
+	 ApplicationMaster host: n1166
+	 ApplicationMaster RPC port: 36395
+	 queue: default
+	 start time: 1747819150110
+	 final status: SUCCEEDED
+	 tracking URL: http://n1166:8088/proxy/application_1747819120663_0001/
+	 user: x_davsj
+25/05/21 11:22:52 INFO ShutdownHookManager: Shutdown hook called
+25/05/21 11:22:52 INFO ShutdownHookManager: Deleting directory /tmp/spark-2d71deea-5c84-4d0e-9b81-ebd30054f521
+25/05/21 11:22:52 INFO ShutdownHookManager: Deleting directory /tmp/spark-0acbc8ab-d512-450d-8359-2675432f15c6
+================= FINAL OUTPUT ass1_max ==========================================
+cat: `BDA/output_predictions/*': No such file or directory
+=========================================================================
+Applicaton id: application_1747819120663_0001
+=========================================================================
+=                              stderr                                   =
+=========================================================================
+LogType:stderr
+LogLastModifiedTime:ons maj 21 11:22:53 +0200 2025
+LogLength:13562
+LogContents:
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+25/05/21 11:19:19 INFO CoarseGrainedExecutorBackend: Started daemon with process name: 794775@n1166
+25/05/21 11:19:19 INFO SignalUtils: Registering signal handler for TERM
+25/05/21 11:19:19 INFO SignalUtils: Registering signal handler for HUP
+25/05/21 11:19:19 INFO SignalUtils: Registering signal handler for INT
+25/05/21 11:19:19 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+25/05/21 11:19:19 INFO SecurityManager: Changing view acls to: x_davsj
+25/05/21 11:19:19 INFO SecurityManager: Changing modify acls to: x_davsj
+25/05/21 11:19:19 INFO SecurityManager: Changing view acls groups to: 
+25/05/21 11:19:19 INFO SecurityManager: Changing modify acls groups to: 
+25/05/21 11:19:19 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: x_davsj; groups with view permissions: EMPTY; users with modify permissions: x_davsj; groups with modify permissions: EMPTY
+25/05/21 11:19:19 INFO TransportClientFactory: Successfully created connection to n1166/10.28.11.66:36395 after 59 ms (0 ms spent in bootstraps)
+25/05/21 11:19:19 INFO SecurityManager: Changing view acls to: x_davsj
+25/05/21 11:19:19 INFO SecurityManager: Changing modify acls to: x_davsj
+25/05/21 11:19:19 INFO SecurityManager: Changing view acls groups to: 
+25/05/21 11:19:19 INFO SecurityManager: Changing modify acls groups to: 
+25/05/21 11:19:19 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: x_davsj; groups with view permissions: EMPTY; users with modify permissions: x_davsj; groups with modify permissions: EMPTY
+25/05/21 11:19:19 INFO TransportClientFactory: Successfully created connection to n1166/10.28.11.66:36395 after 2 ms (0 ms spent in bootstraps)
+25/05/21 11:19:20 INFO DiskBlockManager: Created local directory at /tmp/hadoop-x_davsj/nm-local-dir/usercache/x_davsj/appcache/application_1747819120663_0001/blockmgr-c3ccb1d4-07c0-4735-a268-b297c6c2acb4
+25/05/21 11:19:20 INFO MemoryStore: MemoryStore started with capacity 1048.8 MiB
+25/05/21 11:19:20 INFO YarnCoarseGrainedExecutorBackend: Connecting to driver: spark://CoarseGrainedScheduler@n1166:36395
+25/05/21 11:19:20 INFO ResourceUtils: ==============================================================
+25/05/21 11:19:20 INFO ResourceUtils: No custom resources configured for spark.executor.
+25/05/21 11:19:20 INFO ResourceUtils: ==============================================================
+25/05/21 11:19:20 INFO YarnCoarseGrainedExecutorBackend: Successfully registered with driver
+25/05/21 11:19:20 INFO Executor: Starting executor ID 2 on host n1166
+25/05/21 11:19:20 INFO Executor: OS info Linux, 5.14.0-503.40.1.el9_5.x86_64, amd64
+25/05/21 11:19:20 INFO Executor: Java version 11.0.18
+25/05/21 11:19:20 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 45197.
+25/05/21 11:19:20 INFO NettyBlockTransferService: Server created on n1166:45197
+25/05/21 11:19:20 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+25/05/21 11:19:20 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(2, n1166, 45197, None)
+25/05/21 11:19:20 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(2, n1166, 45197, None)
+25/05/21 11:19:20 INFO BlockManager: Initialized BlockManager: BlockManagerId(2, n1166, 45197, None)
+25/05/21 11:19:20 INFO Executor: Starting executor with user classpath (userClassPathFirst = false): 'file:/tmp/hadoop-x_davsj/nm-local-dir/usercache/x_davsj/appcache/application_1747819120663_0001/container_1747819120663_0001_01_000003/__app__.jar,file:/tmp/hadoop-x_davsj/nm-local-dir/usercache/x_davsj/appcache/application_1747819120663_0001/container_1747819120663_0001_01_000003/__app__.jar'
+25/05/21 11:19:20 INFO Executor: Created or updated repl class loader org.apache.spark.util.MutableURLClassLoader@7763e56d for default.
+25/05/21 11:19:26 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 1
+25/05/21 11:19:26 INFO Executor: Running task 1.0 in stage 0.0 (TID 1)
+25/05/21 11:19:26 INFO TorrentBroadcast: Started reading broadcast variable 2 with 1 pieces (estimated total size 4.0 MiB)
+25/05/21 11:19:26 INFO TransportClientFactory: Successfully created connection to n1166/10.28.11.66:42113 after 3 ms (0 ms spent in bootstraps)
+25/05/21 11:19:26 INFO MemoryStore: Block broadcast_2_piece0 stored as bytes in memory (estimated size 5.0 KiB, free 1048.8 MiB)
+25/05/21 11:19:26 INFO TorrentBroadcast: Reading broadcast variable 2 took 95 ms
+25/05/21 11:19:27 INFO MemoryStore: Block broadcast_2 stored as values in memory (estimated size 8.4 KiB, free 1048.8 MiB)
+25/05/21 11:19:27 INFO HadoopRDD: Input split: hdfs://n1166:9000/user/x_davsj/BDA/input/stations.csv:33849+33850
+25/05/21 11:19:27 INFO TorrentBroadcast: Started reading broadcast variable 1 with 1 pieces (estimated total size 4.0 MiB)
+25/05/21 11:19:27 INFO TransportClientFactory: Successfully created connection to n1166/10.28.11.66:34091 after 2 ms (0 ms spent in bootstraps)
+25/05/21 11:19:27 INFO MemoryStore: Block broadcast_1_piece0 stored as bytes in memory (estimated size 36.2 KiB, free 1048.8 MiB)
+25/05/21 11:19:27 INFO TorrentBroadcast: Reading broadcast variable 1 took 34 ms
+25/05/21 11:19:27 INFO MemoryStore: Block broadcast_1 stored as values in memory (estimated size 445.7 KiB, free 1048.3 MiB)
+25/05/21 11:19:28 INFO PythonRunner: Times: total = 474, boot = 438, init = 35, finish = 1
+25/05/21 11:19:28 INFO Executor: Finished task 1.0 in stage 0.0 (TID 1). 12658 bytes result sent to driver
+25/05/21 11:19:28 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 4
+25/05/21 11:19:28 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 9
+25/05/21 11:19:28 INFO Executor: Running task 2.0 in stage 1.0 (TID 4)
+25/05/21 11:19:28 INFO Executor: Running task 7.0 in stage 1.0 (TID 9)
+25/05/21 11:19:28 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 14
+25/05/21 11:19:28 INFO Executor: Running task 12.0 in stage 1.0 (TID 14)
+25/05/21 11:19:28 INFO TorrentBroadcast: Started reading broadcast variable 5 with 1 pieces (estimated total size 4.0 MiB)
+25/05/21 11:19:28 INFO MemoryStore: Block broadcast_5_piece0 stored as bytes in memory (estimated size 10.0 KiB, free 1048.3 MiB)
+25/05/21 11:19:28 INFO TorrentBroadcast: Reading broadcast variable 5 took 10 ms
+25/05/21 11:19:28 INFO MemoryStore: Block broadcast_5 stored as values in memory (estimated size 17.8 KiB, free 1048.3 MiB)
+25/05/21 11:19:28 INFO HadoopRDD: Input split: hdfs://n1166:9000/user/x_davsj/BDA/input/temperature-readings.csv:1610612736+134217728
+25/05/21 11:19:28 INFO HadoopRDD: Input split: hdfs://n1166:9000/user/x_davsj/BDA/input/temperature-readings.csv:939524096+134217728
+25/05/21 11:19:28 INFO HadoopRDD: Input split: hdfs://n1166:9000/user/x_davsj/BDA/input/temperature-readings.csv:268435456+134217728
+25/05/21 11:19:28 INFO TorrentBroadcast: Started reading broadcast variable 0 with 1 pieces (estimated total size 4.0 MiB)
+25/05/21 11:19:28 INFO MemoryStore: Block broadcast_0_piece0 stored as bytes in memory (estimated size 36.2 KiB, free 1048.3 MiB)
+25/05/21 11:19:28 INFO TorrentBroadcast: Reading broadcast variable 0 took 9 ms
+25/05/21 11:19:28 INFO MemoryStore: Block broadcast_0 stored as values in memory (estimated size 445.7 KiB, free 1047.8 MiB)
+25/05/21 11:21:10 INFO PythonRunner: Times: total = 102352, boot = -320, init = 329, finish = 102343
+25/05/21 11:21:10 INFO MemoryStore: Block rdd_2_7 stored as values in memory (estimated size 42.9 MiB, free 1005.0 MiB)
+25/05/21 11:21:10 INFO TorrentBroadcast: Started reading broadcast variable 4 with 1 pieces (estimated total size 4.0 MiB)
+25/05/21 11:21:10 INFO MemoryStore: Block broadcast_4_piece0 stored as bytes in memory (estimated size 293.0 B, free 1005.0 MiB)
+25/05/21 11:21:10 INFO TorrentBroadcast: Reading broadcast variable 4 took 8 ms
+25/05/21 11:21:10 INFO MemoryStore: Block broadcast_4 stored as values in memory (estimated size 264.0 B, free 1005.0 MiB)
+25/05/21 11:21:10 INFO TorrentBroadcast: Started reading broadcast variable 3 with 1 pieces (estimated total size 4.0 MiB)
+25/05/21 11:21:10 INFO MemoryStore: Block broadcast_3_piece0 stored as bytes in memory (estimated size 14.4 KiB, free 1004.9 MiB)
+25/05/21 11:21:10 INFO TorrentBroadcast: Reading broadcast variable 3 took 6 ms
+25/05/21 11:21:10 INFO MemoryStore: Block broadcast_3 stored as values in memory (estimated size 264.0 B, free 1004.9 MiB)
+25/05/21 11:21:13 INFO PythonRunner: Times: total = 104732, boot = 5, init = 26, finish = 104701
+25/05/21 11:21:13 INFO MemoryStore: Block rdd_2_2 stored as values in memory (estimated size 43.3 MiB, free 961.7 MiB)
+25/05/21 11:21:14 INFO PythonRunner: Times: total = 106246, boot = 11, init = 13, finish = 106222
+25/05/21 11:21:14 INFO MemoryStore: Block rdd_2_12 stored as values in memory (estimated size 44.4 MiB, free 917.2 MiB)
+25/05/21 11:22:37 INFO PythonRunner: Times: total = 86288, boot = -10, init = 49, finish = 86249
+25/05/21 11:22:37 INFO Executor: Finished task 7.0 in stage 1.0 (TID 9). 1669 bytes result sent to driver
+25/05/21 11:22:43 INFO PythonRunner: Times: total = 90076, boot = 8, init = 1, finish = 90067
+25/05/21 11:22:43 INFO Executor: Finished task 2.0 in stage 1.0 (TID 4). 1669 bytes result sent to driver
+25/05/21 11:22:46 INFO PythonRunner: Times: total = 91288, boot = 5, init = 1, finish = 91282
+25/05/21 11:22:46 INFO Executor: Finished task 12.0 in stage 1.0 (TID 14). 1626 bytes result sent to driver
+25/05/21 11:22:51 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 21
+25/05/21 11:22:51 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 26
+25/05/21 11:22:51 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 31
+25/05/21 11:22:51 INFO Executor: Running task 14.0 in stage 2.0 (TID 26)
+25/05/21 11:22:51 INFO Executor: Running task 7.0 in stage 2.0 (TID 31)
+25/05/21 11:22:51 INFO Executor: Running task 8.0 in stage 2.0 (TID 21)
+25/05/21 11:22:51 INFO MapOutputTrackerWorker: Updating epoch to 1 and clearing cache
+25/05/21 11:22:51 INFO TorrentBroadcast: Started reading broadcast variable 6 with 1 pieces (estimated total size 4.0 MiB)
+25/05/21 11:22:51 INFO MemoryStore: Block broadcast_6_piece0 stored as bytes in memory (estimated size 6.3 KiB, free 917.3 MiB)
+25/05/21 11:22:51 INFO TorrentBroadcast: Reading broadcast variable 6 took 6 ms
+25/05/21 11:22:51 INFO MemoryStore: Block broadcast_6 stored as values in memory (estimated size 10.9 KiB, free 917.2 MiB)
+25/05/21 11:22:51 INFO MapOutputTrackerWorker: Don't have map outputs for shuffle 0, fetching them
+25/05/21 11:22:51 INFO MapOutputTrackerWorker: Don't have map outputs for shuffle 0, fetching them
+25/05/21 11:22:51 INFO MapOutputTrackerWorker: Don't have map outputs for shuffle 0, fetching them
+25/05/21 11:22:51 INFO MapOutputTrackerWorker: Doing the fetch; tracker endpoint = NettyRpcEndpointRef(spark://MapOutputTracker@n1166:36395)
+25/05/21 11:22:51 INFO MapOutputTrackerWorker: Got the map output locations
+25/05/21 11:22:51 INFO ShuffleBlockFetcherIterator: Getting 0 (0.0 B) non-empty blocks including 0 (0.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+25/05/21 11:22:51 INFO ShuffleBlockFetcherIterator: Getting 16 (2.4 KiB) non-empty blocks including 3 (468.0 B) local and 13 (2028.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+25/05/21 11:22:51 INFO ShuffleBlockFetcherIterator: Getting 16 (2.4 KiB) non-empty blocks including 3 (468.0 B) local and 13 (2028.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+25/05/21 11:22:51 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 15 ms
+25/05/21 11:22:51 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 14 ms
+25/05/21 11:22:51 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 19 ms
+25/05/21 11:22:51 INFO PythonRunner: Times: total = 8, boot = -13938, init = 13946, finish = 0
+25/05/21 11:22:51 INFO Executor: Finished task 7.0 in stage 2.0 (TID 31). 2057 bytes result sent to driver
+25/05/21 11:22:51 INFO TransportClientFactory: Successfully created connection to n1166/10.28.11.66:38683 after 5 ms (0 ms spent in bootstraps)
+25/05/21 11:22:51 INFO TransportClientFactory: Successfully created connection to n1166/10.28.11.66:37727 after 4 ms (0 ms spent in bootstraps)
+25/05/21 11:22:51 INFO TransportClientFactory: Successfully created connection to n1166/10.28.11.66:43253 after 5 ms (0 ms spent in bootstraps)
+25/05/21 11:22:51 INFO PythonRunner: Times: total = 27, boot = -5084, init = 5111, finish = 0
+25/05/21 11:22:51 INFO PythonRunner: Times: total = 26, boot = -7814, init = 7840, finish = 0
+25/05/21 11:22:51 INFO Executor: Finished task 14.0 in stage 2.0 (TID 26). 2181 bytes result sent to driver
+25/05/21 11:22:51 INFO Executor: Finished task 8.0 in stage 2.0 (TID 21). 2181 bytes result sent to driver
+25/05/21 11:22:52 INFO YarnCoarseGrainedExecutorBackend: Driver commanded a shutdown
+25/05/21 11:22:52 INFO MemoryStore: MemoryStore cleared
+25/05/21 11:22:52 INFO BlockManager: BlockManager stopped
+25/05/21 11:22:52 INFO ShutdownHookManager: Shutdown hook called
+25/05/21 11:22:52 INFO ShutdownHookManager: Deleting directory /tmp/hadoop-x_davsj/nm-local-dir/usercache/x_davsj/appcache/application_1747819120663_0001/spark-a2ff1fc7-d667-42f7-851a-15340b4434d7
+
+End of LogType:stderr
+***********************************************************************
+
+Container: container_1747819120663_0001_01_000003 on n1166_36773
+LogAggregationType: AGGREGATED
+================================================================
+LogType:stderr
+LogLastModifiedTime:ons maj 21 11:22:53 +0200 2025
+LogLength:46525
+LogContents:
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+25/05/21 11:19:14 INFO SignalUtils: Registering signal handler for TERM
+25/05/21 11:19:14 INFO SignalUtils: Registering signal handler for HUP
+25/05/21 11:19:14 INFO SignalUtils: Registering signal handler for INT
+25/05/21 11:19:15 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+25/05/21 11:19:15 INFO ApplicationMaster: ApplicationAttemptId: appattempt_1747819120663_0001_000001
+25/05/21 11:19:15 INFO ApplicationMaster: Starting the user application in a separate Thread
+25/05/21 11:19:15 INFO ApplicationMaster: Waiting for spark context initialization...
+25/05/21 11:19:16 INFO SparkContext: Running Spark version 3.5.1
+25/05/21 11:19:16 INFO SparkContext: OS info Linux, 5.14.0-503.40.1.el9_5.x86_64, amd64
+25/05/21 11:19:16 INFO SparkContext: Java version 11.0.18
+25/05/21 11:19:16 INFO ResourceUtils: ==============================================================
+25/05/21 11:19:16 INFO ResourceUtils: No custom resources configured for spark.driver.
+25/05/21 11:19:16 INFO ResourceUtils: ==============================================================
+25/05/21 11:19:16 INFO SparkContext: Submitted application: lab_kernel
+25/05/21 11:19:16 INFO ResourceProfile: Default ResourceProfile created, executor resources: Map(cores -> name: cores, amount: 4, script: , vendor: , memory -> name: memory, amount: 2048, script: , vendor: , offHeap -> name: offHeap, amount: 0, script: , vendor: ), task resources: Map(cpus -> name: cpus, amount: 1.0)
+25/05/21 11:19:16 INFO ResourceProfile: Limiting resource is cpus at 4 tasks per executor
+25/05/21 11:19:16 INFO ResourceProfileManager: Added ResourceProfile id: 0
+25/05/21 11:19:16 INFO SecurityManager: Changing view acls to: x_davsj
+25/05/21 11:19:16 INFO SecurityManager: Changing modify acls to: x_davsj
+25/05/21 11:19:16 INFO SecurityManager: Changing view acls groups to: 
+25/05/21 11:19:16 INFO SecurityManager: Changing modify acls groups to: 
+25/05/21 11:19:16 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: x_davsj; groups with view permissions: EMPTY; users with modify permissions: x_davsj; groups with modify permissions: EMPTY
+25/05/21 11:19:16 INFO Utils: Successfully started service 'sparkDriver' on port 36395.
+25/05/21 11:19:16 INFO SparkEnv: Registering MapOutputTracker
+25/05/21 11:19:16 INFO SparkEnv: Registering BlockManagerMaster
+25/05/21 11:19:16 INFO BlockManagerMasterEndpoint: Using org.apache.spark.storage.DefaultTopologyMapper for getting topology information
+25/05/21 11:19:16 INFO BlockManagerMasterEndpoint: BlockManagerMasterEndpoint up
+25/05/21 11:19:16 INFO SparkEnv: Registering BlockManagerMasterHeartbeat
+25/05/21 11:19:16 INFO DiskBlockManager: Created local directory at /tmp/hadoop-x_davsj/nm-local-dir/usercache/x_davsj/appcache/application_1747819120663_0001/blockmgr-e4893244-d102-4764-aa6b-16f647ee6087
+25/05/21 11:19:16 INFO MemoryStore: MemoryStore started with capacity 1048.8 MiB
+25/05/21 11:19:16 INFO SparkEnv: Registering OutputCommitCoordinator
+25/05/21 11:19:16 INFO JettyUtils: Start Jetty 0.0.0.0:0 for SparkUI
+25/05/21 11:19:16 INFO Utils: Successfully started service 'SparkUI' on port 45363.
+25/05/21 11:19:16 INFO ServerInfo: Adding filter to /: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+25/05/21 11:19:16 INFO YarnClusterScheduler: Created YarnClusterScheduler
+25/05/21 11:19:16 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 42113.
+25/05/21 11:19:16 INFO NettyBlockTransferService: Server created on n1166:42113
+25/05/21 11:19:16 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+25/05/21 11:19:16 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(driver, n1166, 42113, None)
+25/05/21 11:19:16 INFO BlockManagerMasterEndpoint: Registering block manager n1166:42113 with 1048.8 MiB RAM, BlockManagerId(driver, n1166, 42113, None)
+25/05/21 11:19:16 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(driver, n1166, 42113, None)
+25/05/21 11:19:16 INFO BlockManager: Initialized BlockManager: BlockManagerId(driver, n1166, 42113, None)
+25/05/21 11:19:17 INFO SingleEventLogFileWriter: Logging events to file:/home/x_davsj/BDA_demo/spark/logs/spark-events/application_1747819120663_0001_1.inprogress
+25/05/21 11:19:17 INFO ServerInfo: Adding filter to /jobs: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+25/05/21 11:19:17 INFO ServerInfo: Adding filter to /jobs/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+25/05/21 11:19:17 INFO ServerInfo: Adding filter to /jobs/job: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+25/05/21 11:19:17 INFO ServerInfo: Adding filter to /jobs/job/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+25/05/21 11:19:17 INFO ServerInfo: Adding filter to /stages: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+25/05/21 11:19:17 INFO ServerInfo: Adding filter to /stages/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+25/05/21 11:19:17 INFO ServerInfo: Adding filter to /stages/stage: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+25/05/21 11:19:17 INFO ServerInfo: Adding filter to /stages/stage/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+25/05/21 11:19:17 INFO ServerInfo: Adding filter to /stages/pool: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+25/05/21 11:19:17 INFO ServerInfo: Adding filter to /stages/pool/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+25/05/21 11:19:17 INFO ServerInfo: Adding filter to /storage: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+25/05/21 11:19:17 INFO ServerInfo: Adding filter to /storage/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+25/05/21 11:19:17 INFO ServerInfo: Adding filter to /storage/rdd: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+25/05/21 11:19:17 INFO ServerInfo: Adding filter to /storage/rdd/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+25/05/21 11:19:17 INFO ServerInfo: Adding filter to /environment: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+25/05/21 11:19:17 INFO ServerInfo: Adding filter to /environment/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+25/05/21 11:19:17 INFO ServerInfo: Adding filter to /executors: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+25/05/21 11:19:17 INFO ServerInfo: Adding filter to /executors/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+25/05/21 11:19:17 INFO ServerInfo: Adding filter to /executors/threadDump: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+25/05/21 11:19:17 INFO ServerInfo: Adding filter to /executors/threadDump/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+25/05/21 11:19:17 INFO ServerInfo: Adding filter to /executors/heapHistogram: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+25/05/21 11:19:17 INFO ServerInfo: Adding filter to /executors/heapHistogram/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+25/05/21 11:19:17 INFO ServerInfo: Adding filter to /static: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+25/05/21 11:19:17 INFO ServerInfo: Adding filter to /: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+25/05/21 11:19:17 INFO ServerInfo: Adding filter to /api: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+25/05/21 11:19:17 INFO ServerInfo: Adding filter to /jobs/job/kill: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+25/05/21 11:19:17 INFO ServerInfo: Adding filter to /stages/stage/kill: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+25/05/21 11:19:17 INFO ServerInfo: Adding filter to /metrics/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+25/05/21 11:19:17 INFO DefaultNoHARMFailoverProxyProvider: Connecting to ResourceManager at n1166/10.28.11.66:8030
+25/05/21 11:19:17 INFO YarnRMClient: Registering the ApplicationMaster
+25/05/21 11:19:17 INFO ApplicationMaster: Preparing Local resources
+25/05/21 11:19:17 INFO SecurityManager: Changing view acls to: x_davsj
+25/05/21 11:19:17 INFO SecurityManager: Changing modify acls to: x_davsj
+25/05/21 11:19:17 INFO SecurityManager: Changing view acls groups to: 
+25/05/21 11:19:17 INFO SecurityManager: Changing modify acls groups to: 
+25/05/21 11:19:17 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: x_davsj; groups with view permissions: EMPTY; users with modify permissions: x_davsj; groups with modify permissions: EMPTY
+25/05/21 11:19:17 INFO ApplicationMaster: 
+===============================================================================
+Default YARN executor launch context:
+  env:
+    CLASSPATH -> {{PWD}}<CPS>{{PWD}}/__spark_conf__<CPS>{{PWD}}/__spark_libs__/*<CPS>{{PWD}}/__spark_conf__/__hadoop_conf__
+    SPARK_YARN_STAGING_DIR -> hdfs://n1166:9000/user/x_davsj/.sparkStaging/application_1747819120663_0001
+    SPARK_USER -> x_davsj
+    PYTHONPATH -> {{PWD}}/pyspark.zip<CPS>{{PWD}}/py4j-0.10.9.7-src.zip
+    SPARK_PREFER_IPV6 -> false
+
+  command:
+    {{JAVA_HOME}}/bin/java \ 
+      -server \ 
+      -Xmx2048m \ 
+      '-Djava.net.preferIPv6Addresses=false' \ 
+      '-XX:+IgnoreUnrecognizedVMOptions' \ 
+      '--add-opens=java.base/java.lang=ALL-UNNAMED' \ 
+      '--add-opens=java.base/java.lang.invoke=ALL-UNNAMED' \ 
+      '--add-opens=java.base/java.lang.reflect=ALL-UNNAMED' \ 
+      '--add-opens=java.base/java.io=ALL-UNNAMED' \ 
+      '--add-opens=java.base/java.net=ALL-UNNAMED' \ 
+      '--add-opens=java.base/java.nio=ALL-UNNAMED' \ 
+      '--add-opens=java.base/java.util=ALL-UNNAMED' \ 
+      '--add-opens=java.base/java.util.concurrent=ALL-UNNAMED' \ 
+      '--add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED' \ 
+      '--add-opens=java.base/jdk.internal.ref=ALL-UNNAMED' \ 
+      '--add-opens=java.base/sun.nio.ch=ALL-UNNAMED' \ 
+      '--add-opens=java.base/sun.nio.cs=ALL-UNNAMED' \ 
+      '--add-opens=java.base/sun.security.action=ALL-UNNAMED' \ 
+      '--add-opens=java.base/sun.util.calendar=ALL-UNNAMED' \ 
+      '--add-opens=java.security.jgss/sun.security.krb5=ALL-UNNAMED' \ 
+      '-Djdk.reflect.useDirectMethodHandle=false' \ 
+      -Djava.io.tmpdir={{PWD}}/tmp \ 
+      '-Dspark.driver.port=36395' \ 
+      '-Dspark.ui.port=0' \ 
+      -Dspark.yarn.app.container.log.dir=<LOG_DIR> \ 
+      -XX:OnOutOfMemoryError='kill %p' \ 
+      org.apache.spark.executor.YarnCoarseGrainedExecutorBackend \ 
+      --driver-url \ 
+      spark://CoarseGrainedScheduler@n1166:36395 \ 
+      --executor-id \ 
+      <executorId> \ 
+      --hostname \ 
+      <hostname> \ 
+      --cores \ 
+      4 \ 
+      --app-id \ 
+      application_1747819120663_0001 \ 
+      --resourceProfileId \ 
+      0 \ 
+      1><LOG_DIR>/stdout \ 
+      2><LOG_DIR>/stderr
+
+  resources:
+    pyspark.zip -> resource { scheme: "hdfs" host: "n1166" port: 9000 file: "/user/x_davsj/.sparkStaging/application_1747819120663_0001/pyspark.zip" } size: 2431025 timestamp: 1747819149806 type: FILE visibility: PRIVATE
+    __spark_libs__ -> resource { scheme: "hdfs" host: "n1166" port: 9000 file: "/user/x_davsj/.sparkStaging/application_1747819120663_0001/__spark_libs__16746279808495776611.zip" } size: 337765847 timestamp: 1747819148563 type: ARCHIVE visibility: PRIVATE
+    py4j-0.10.9.7-src.zip -> resource { scheme: "hdfs" host: "n1166" port: 9000 file: "/user/x_davsj/.sparkStaging/application_1747819120663_0001/py4j-0.10.9.7-src.zip" } size: 42424 timestamp: 1747819149823 type: FILE visibility: PRIVATE
+    __spark_conf__ -> resource { scheme: "hdfs" host: "n1166" port: 9000 file: "/user/x_davsj/.sparkStaging/application_1747819120663_0001/__spark_conf__.zip" } size: 247029 timestamp: 1747819149959 type: ARCHIVE visibility: PRIVATE
+
+===============================================================================
+25/05/21 11:19:17 INFO YarnAllocator: Resource profile 0 doesn't exist, adding it
+25/05/21 11:19:17 INFO Configuration: resource-types.xml not found
+25/05/21 11:19:17 INFO ResourceUtils: Unable to find 'resource-types.xml'.
+25/05/21 11:19:17 INFO YarnSchedulerBackend$YarnSchedulerEndpoint: ApplicationMaster registered as NettyRpcEndpointRef(spark://YarnAM@n1166:36395)
+25/05/21 11:19:17 INFO YarnAllocator: Will request 9 executor container(s) for  ResourceProfile Id: 0, each with 4 core(s) and 2432 MB memory. with custom resources: <memory:2432, vCores:4>
+25/05/21 11:19:17 INFO YarnAllocator: Submitted 9 unlocalized container requests.
+25/05/21 11:19:17 INFO ApplicationMaster: Started progress reporter thread with (heartbeat : 3000, initial allocation : 200) intervals
+25/05/21 11:19:17 INFO YarnAllocator: Launching container container_1747819120663_0001_01_000002 on host n1171 for executor with ID 1 for ResourceProfile Id 0
+25/05/21 11:19:17 INFO YarnAllocator: Launching container container_1747819120663_0001_01_000003 on host n1166 for executor with ID 2 for ResourceProfile Id 0
+25/05/21 11:19:17 INFO YarnAllocator: Received 2 containers from YARN, launching executors on 2 of them.
+25/05/21 11:19:19 INFO YarnAllocator: Launching container container_1747819120663_0001_01_000004 on host n1166 for executor with ID 3 for ResourceProfile Id 0
+25/05/21 11:19:19 INFO YarnAllocator: Launching container container_1747819120663_0001_01_000005 on host n1171 for executor with ID 4 for ResourceProfile Id 0
+25/05/21 11:19:19 INFO YarnAllocator: Received 2 containers from YARN, launching executors on 2 of them.
+25/05/21 11:19:20 INFO YarnSchedulerBackend$YarnDriverEndpoint: Registered executor NettyRpcEndpointRef(spark-client://Executor) (10.28.11.66:42292) with ID 2,  ResourceProfileId 0
+25/05/21 11:19:20 INFO BlockManagerMasterEndpoint: Registering block manager n1166:45197 with 1048.8 MiB RAM, BlockManagerId(2, n1166, 45197, None)
+25/05/21 11:19:20 INFO YarnAllocator: Launching container container_1747819120663_0001_01_000006 on host n1166 for executor with ID 5 for ResourceProfile Id 0
+25/05/21 11:19:20 INFO YarnAllocator: Launching container container_1747819120663_0001_01_000007 on host n1171 for executor with ID 6 for ResourceProfile Id 0
+25/05/21 11:19:20 INFO YarnAllocator: Received 2 containers from YARN, launching executors on 2 of them.
+25/05/21 11:19:21 INFO YarnSchedulerBackend$YarnDriverEndpoint: Registered executor NettyRpcEndpointRef(spark-client://Executor) (10.28.11.66:35332) with ID 3,  ResourceProfileId 0
+25/05/21 11:19:21 INFO BlockManagerMasterEndpoint: Registering block manager n1166:38683 with 1048.8 MiB RAM, BlockManagerId(3, n1166, 38683, None)
+25/05/21 11:19:23 INFO YarnSchedulerBackend$YarnDriverEndpoint: Registered executor NettyRpcEndpointRef(spark-client://Executor) (10.28.11.66:35354) with ID 5,  ResourceProfileId 0
+25/05/21 11:19:23 INFO BlockManagerMasterEndpoint: Registering block manager n1166:34091 with 1048.8 MiB RAM, BlockManagerId(5, n1166, 34091, None)
+25/05/21 11:19:23 INFO YarnSchedulerBackend$YarnDriverEndpoint: Registered executor NettyRpcEndpointRef(spark-client://Executor) (10.28.11.71:59162) with ID 4,  ResourceProfileId 0
+25/05/21 11:19:23 INFO YarnSchedulerBackend$YarnDriverEndpoint: Registered executor NettyRpcEndpointRef(spark-client://Executor) (10.28.11.71:59176) with ID 1,  ResourceProfileId 0
+25/05/21 11:19:23 INFO BlockManagerMasterEndpoint: Registering block manager n1171:33475 with 1048.8 MiB RAM, BlockManagerId(4, n1171, 33475, None)
+25/05/21 11:19:23 INFO BlockManagerMasterEndpoint: Registering block manager n1171:37609 with 1048.8 MiB RAM, BlockManagerId(1, n1171, 37609, None)
+25/05/21 11:19:23 INFO YarnSchedulerBackend$YarnDriverEndpoint: Registered executor NettyRpcEndpointRef(spark-client://Executor) (10.28.11.71:59180) with ID 6,  ResourceProfileId 0
+25/05/21 11:19:23 INFO BlockManagerMasterEndpoint: Registering block manager n1171:33849 with 1048.8 MiB RAM, BlockManagerId(6, n1171, 33849, None)
+25/05/21 11:19:23 INFO YarnAllocator: Launching container container_1747819120663_0001_01_000008 on host n1166 for executor with ID 7 for ResourceProfile Id 0
+25/05/21 11:19:23 INFO YarnAllocator: Launching container container_1747819120663_0001_01_000009 on host n1171 for executor with ID 8 for ResourceProfile Id 0
+25/05/21 11:19:23 INFO YarnAllocator: Launching container container_1747819120663_0001_01_000010 on host n1166 for executor with ID 9 for ResourceProfile Id 0
+25/05/21 11:19:23 INFO YarnAllocator: Received 5 containers from YARN, launching executors on 3 of them.
+25/05/21 11:19:25 INFO YarnSchedulerBackend$YarnDriverEndpoint: Registered executor NettyRpcEndpointRef(spark-client://Executor) (10.28.11.71:59194) with ID 8,  ResourceProfileId 0
+25/05/21 11:19:26 INFO BlockManagerMasterEndpoint: Registering block manager n1171:38713 with 1048.8 MiB RAM, BlockManagerId(8, n1171, 38713, None)
+25/05/21 11:19:26 INFO YarnSchedulerBackend$YarnDriverEndpoint: Registered executor NettyRpcEndpointRef(spark-client://Executor) (10.28.11.66:35380) with ID 9,  ResourceProfileId 0
+25/05/21 11:19:26 INFO YarnSchedulerBackend$YarnDriverEndpoint: Registered executor NettyRpcEndpointRef(spark-client://Executor) (10.28.11.66:35392) with ID 7,  ResourceProfileId 0
+25/05/21 11:19:26 INFO YarnClusterSchedulerBackend: SchedulerBackend is ready for scheduling beginning after reached minRegisteredResourcesRatio: 0.8
+25/05/21 11:19:26 INFO YarnClusterScheduler: YarnClusterScheduler.postStartHook done
+25/05/21 11:19:26 INFO BlockManagerMasterEndpoint: Registering block manager n1166:43253 with 1048.8 MiB RAM, BlockManagerId(9, n1166, 43253, None)
+25/05/21 11:19:26 INFO BlockManagerMasterEndpoint: Registering block manager n1166:37727 with 1048.8 MiB RAM, BlockManagerId(7, n1166, 37727, None)
+25/05/21 11:19:26 INFO MemoryStore: Block broadcast_0 stored as values in memory (estimated size 248.2 KiB, free 1048.6 MiB)
+25/05/21 11:19:26 INFO MemoryStore: Block broadcast_0_piece0 stored as bytes in memory (estimated size 36.2 KiB, free 1048.5 MiB)
+25/05/21 11:19:26 INFO BlockManagerInfo: Added broadcast_0_piece0 in memory on n1166:42113 (size: 36.2 KiB, free: 1048.8 MiB)
+25/05/21 11:19:26 INFO SparkContext: Created broadcast 0 from textFile at NativeMethodAccessorImpl.java:0
+25/05/21 11:19:26 INFO MemoryStore: Block broadcast_1 stored as values in memory (estimated size 248.2 KiB, free 1048.3 MiB)
+25/05/21 11:19:26 INFO MemoryStore: Block broadcast_1_piece0 stored as bytes in memory (estimated size 36.2 KiB, free 1048.2 MiB)
+25/05/21 11:19:26 INFO BlockManagerInfo: Added broadcast_1_piece0 in memory on n1166:42113 (size: 36.2 KiB, free: 1048.7 MiB)
+25/05/21 11:19:26 INFO SparkContext: Created broadcast 1 from textFile at NativeMethodAccessorImpl.java:0
+25/05/21 11:19:26 INFO FileInputFormat: Total input files to process : 1
+25/05/21 11:19:26 INFO SparkContext: Starting job: collectAsMap at /tmp/hadoop-x_davsj/nm-local-dir/usercache/x_davsj/appcache/application_1747819120663_0001/container_1747819120663_0001_01_000001/bda3.py:59
+25/05/21 11:19:26 INFO DAGScheduler: Got job 0 (collectAsMap at /tmp/hadoop-x_davsj/nm-local-dir/usercache/x_davsj/appcache/application_1747819120663_0001/container_1747819120663_0001_01_000001/bda3.py:59) with 2 output partitions
+25/05/21 11:19:26 INFO DAGScheduler: Final stage: ResultStage 0 (collectAsMap at /tmp/hadoop-x_davsj/nm-local-dir/usercache/x_davsj/appcache/application_1747819120663_0001/container_1747819120663_0001_01_000001/bda3.py:59)
+25/05/21 11:19:26 INFO DAGScheduler: Parents of final stage: List()
+25/05/21 11:19:26 INFO DAGScheduler: Missing parents: List()
+25/05/21 11:19:26 INFO DAGScheduler: Submitting ResultStage 0 (PythonRDD[5] at collectAsMap at /tmp/hadoop-x_davsj/nm-local-dir/usercache/x_davsj/appcache/application_1747819120663_0001/container_1747819120663_0001_01_000001/bda3.py:59), which has no missing parents
+25/05/21 11:19:26 INFO MemoryStore: Block broadcast_2 stored as values in memory (estimated size 8.4 KiB, free 1048.2 MiB)
+25/05/21 11:19:26 INFO MemoryStore: Block broadcast_2_piece0 stored as bytes in memory (estimated size 5.0 KiB, free 1048.2 MiB)
+25/05/21 11:19:26 INFO BlockManagerInfo: Added broadcast_2_piece0 in memory on n1166:42113 (size: 5.0 KiB, free: 1048.7 MiB)
+25/05/21 11:19:26 INFO SparkContext: Created broadcast 2 from broadcast at DAGScheduler.scala:1585
+25/05/21 11:19:26 INFO DAGScheduler: Submitting 2 missing tasks from ResultStage 0 (PythonRDD[5] at collectAsMap at /tmp/hadoop-x_davsj/nm-local-dir/usercache/x_davsj/appcache/application_1747819120663_0001/container_1747819120663_0001_01_000001/bda3.py:59) (first 15 tasks are for partitions Vector(0, 1))
+25/05/21 11:19:26 INFO YarnClusterScheduler: Adding task set 0.0 with 2 tasks resource profile 0
+25/05/21 11:19:26 INFO TaskSetManager: Starting task 0.0 in stage 0.0 (TID 0) (n1166, executor 5, partition 0, NODE_LOCAL, 7700 bytes) 
+25/05/21 11:19:26 INFO TaskSetManager: Starting task 1.0 in stage 0.0 (TID 1) (n1166, executor 2, partition 1, NODE_LOCAL, 7700 bytes) 
+25/05/21 11:19:26 INFO BlockManagerInfo: Added broadcast_2_piece0 in memory on n1166:34091 (size: 5.0 KiB, free: 1048.8 MiB)
+25/05/21 11:19:26 INFO BlockManagerInfo: Added broadcast_2_piece0 in memory on n1166:45197 (size: 5.0 KiB, free: 1048.8 MiB)
+25/05/21 11:19:27 INFO BlockManagerInfo: Added broadcast_1_piece0 in memory on n1166:34091 (size: 36.2 KiB, free: 1048.8 MiB)
+25/05/21 11:19:27 INFO BlockManagerInfo: Added broadcast_1_piece0 in memory on n1166:45197 (size: 36.2 KiB, free: 1048.8 MiB)
+25/05/21 11:19:28 INFO TaskSetManager: Finished task 0.0 in stage 0.0 (TID 0) in 1482 ms on n1166 (executor 5) (1/2)
+25/05/21 11:19:28 INFO PythonAccumulatorV2: Connected to AccumulatorServer at host: 127.0.0.1 port: 57123
+25/05/21 11:19:28 INFO TaskSetManager: Finished task 1.0 in stage 0.0 (TID 1) in 1520 ms on n1166 (executor 2) (2/2)
+25/05/21 11:19:28 INFO YarnClusterScheduler: Removed TaskSet 0.0, whose tasks have all completed, from pool 
+25/05/21 11:19:28 INFO DAGScheduler: ResultStage 0 (collectAsMap at /tmp/hadoop-x_davsj/nm-local-dir/usercache/x_davsj/appcache/application_1747819120663_0001/container_1747819120663_0001_01_000001/bda3.py:59) finished in 1.591 s
+25/05/21 11:19:28 INFO DAGScheduler: Job 0 is finished. Cancelling potential speculative or zombie tasks for this job
+25/05/21 11:19:28 INFO YarnClusterScheduler: Killing all running tasks in stage 0: Stage finished
+25/05/21 11:19:28 INFO DAGScheduler: Job 0 finished: collectAsMap at /tmp/hadoop-x_davsj/nm-local-dir/usercache/x_davsj/appcache/application_1747819120663_0001/container_1747819120663_0001_01_000001/bda3.py:59, took 1.628314 s
+25/05/21 11:19:28 INFO MemoryStore: Block broadcast_3 stored as values in memory (estimated size 296.0 B, free 1048.2 MiB)
+25/05/21 11:19:28 INFO MemoryStore: Block broadcast_3_piece0 stored as bytes in memory (estimated size 14.4 KiB, free 1048.2 MiB)
+25/05/21 11:19:28 INFO BlockManagerInfo: Added broadcast_3_piece0 in memory on n1166:42113 (size: 14.4 KiB, free: 1048.7 MiB)
+25/05/21 11:19:28 INFO SparkContext: Created broadcast 3 from broadcast at NativeMethodAccessorImpl.java:0
+25/05/21 11:19:28 INFO MemoryStore: Block broadcast_4 stored as values in memory (estimated size 296.0 B, free 1048.2 MiB)
+25/05/21 11:19:28 INFO MemoryStore: Block broadcast_4_piece0 stored as bytes in memory (estimated size 293.0 B, free 1048.2 MiB)
+25/05/21 11:19:28 INFO BlockManagerInfo: Added broadcast_4_piece0 in memory on n1166:42113 (size: 293.0 B, free: 1048.7 MiB)
+25/05/21 11:19:28 INFO SparkContext: Created broadcast 4 from broadcast at NativeMethodAccessorImpl.java:0
+25/05/21 11:19:28 INFO FileInputFormat: Total input files to process : 1
+25/05/21 11:19:28 INFO SparkContext: Starting job: collect at /tmp/hadoop-x_davsj/nm-local-dir/usercache/x_davsj/appcache/application_1747819120663_0001/container_1747819120663_0001_01_000001/bda3.py:186
+25/05/21 11:19:28 INFO DAGScheduler: Registering RDD 7 (reduceByKey at /tmp/hadoop-x_davsj/nm-local-dir/usercache/x_davsj/appcache/application_1747819120663_0001/container_1747819120663_0001_01_000001/bda3.py:186) as input to shuffle 0
+25/05/21 11:19:28 INFO DAGScheduler: Got job 1 (collect at /tmp/hadoop-x_davsj/nm-local-dir/usercache/x_davsj/appcache/application_1747819120663_0001/container_1747819120663_0001_01_000001/bda3.py:186) with 16 output partitions
+25/05/21 11:19:28 INFO DAGScheduler: Final stage: ResultStage 2 (collect at /tmp/hadoop-x_davsj/nm-local-dir/usercache/x_davsj/appcache/application_1747819120663_0001/container_1747819120663_0001_01_000001/bda3.py:186)
+25/05/21 11:19:28 INFO DAGScheduler: Parents of final stage: List(ShuffleMapStage 1)
+25/05/21 11:19:28 INFO DAGScheduler: Missing parents: List(ShuffleMapStage 1)
+25/05/21 11:19:28 INFO DAGScheduler: Submitting ShuffleMapStage 1 (PairwiseRDD[7] at reduceByKey at /tmp/hadoop-x_davsj/nm-local-dir/usercache/x_davsj/appcache/application_1747819120663_0001/container_1747819120663_0001_01_000001/bda3.py:186), which has no missing parents
+25/05/21 11:19:28 INFO MemoryStore: Block broadcast_5 stored as values in memory (estimated size 17.8 KiB, free 1048.2 MiB)
+25/05/21 11:19:28 INFO MemoryStore: Block broadcast_5_piece0 stored as bytes in memory (estimated size 10.0 KiB, free 1048.2 MiB)
+25/05/21 11:19:28 INFO BlockManagerInfo: Added broadcast_5_piece0 in memory on n1166:42113 (size: 10.0 KiB, free: 1048.7 MiB)
+25/05/21 11:19:28 INFO SparkContext: Created broadcast 5 from broadcast at DAGScheduler.scala:1585
+25/05/21 11:19:28 INFO DAGScheduler: Submitting 16 missing tasks from ShuffleMapStage 1 (PairwiseRDD[7] at reduceByKey at /tmp/hadoop-x_davsj/nm-local-dir/usercache/x_davsj/appcache/application_1747819120663_0001/container_1747819120663_0001_01_000001/bda3.py:186) (first 15 tasks are for partitions Vector(0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14))
+25/05/21 11:19:28 INFO YarnClusterScheduler: Adding task set 1.0 with 16 tasks resource profile 0
+25/05/21 11:19:28 INFO TaskSetManager: Starting task 0.0 in stage 1.0 (TID 2) (n1166, executor 5, partition 0, NODE_LOCAL, 7701 bytes) 
+25/05/21 11:19:28 INFO TaskSetManager: Starting task 1.0 in stage 1.0 (TID 3) (n1166, executor 7, partition 1, NODE_LOCAL, 7701 bytes) 
+25/05/21 11:19:28 INFO TaskSetManager: Starting task 2.0 in stage 1.0 (TID 4) (n1166, executor 2, partition 2, NODE_LOCAL, 7701 bytes) 
+25/05/21 11:19:28 INFO TaskSetManager: Starting task 3.0 in stage 1.0 (TID 5) (n1166, executor 3, partition 3, NODE_LOCAL, 7701 bytes) 
+25/05/21 11:19:28 INFO TaskSetManager: Starting task 4.0 in stage 1.0 (TID 6) (n1166, executor 9, partition 4, NODE_LOCAL, 7701 bytes) 
+25/05/21 11:19:28 INFO TaskSetManager: Starting task 5.0 in stage 1.0 (TID 7) (n1166, executor 5, partition 5, NODE_LOCAL, 7701 bytes) 
+25/05/21 11:19:28 INFO TaskSetManager: Starting task 6.0 in stage 1.0 (TID 8) (n1166, executor 7, partition 6, NODE_LOCAL, 7701 bytes) 
+25/05/21 11:19:28 INFO TaskSetManager: Starting task 7.0 in stage 1.0 (TID 9) (n1166, executor 2, partition 7, NODE_LOCAL, 7701 bytes) 
+25/05/21 11:19:28 INFO TaskSetManager: Starting task 8.0 in stage 1.0 (TID 10) (n1166, executor 3, partition 8, NODE_LOCAL, 7701 bytes) 
+25/05/21 11:19:28 INFO TaskSetManager: Starting task 9.0 in stage 1.0 (TID 11) (n1166, executor 9, partition 9, NODE_LOCAL, 7701 bytes) 
+25/05/21 11:19:28 INFO TaskSetManager: Starting task 10.0 in stage 1.0 (TID 12) (n1166, executor 5, partition 10, NODE_LOCAL, 7701 bytes) 
+25/05/21 11:19:28 INFO TaskSetManager: Starting task 11.0 in stage 1.0 (TID 13) (n1166, executor 7, partition 11, NODE_LOCAL, 7701 bytes) 
+25/05/21 11:19:28 INFO TaskSetManager: Starting task 12.0 in stage 1.0 (TID 14) (n1166, executor 2, partition 12, NODE_LOCAL, 7701 bytes) 
+25/05/21 11:19:28 INFO TaskSetManager: Starting task 13.0 in stage 1.0 (TID 15) (n1166, executor 3, partition 13, NODE_LOCAL, 7701 bytes) 
+25/05/21 11:19:28 INFO TaskSetManager: Starting task 14.0 in stage 1.0 (TID 16) (n1166, executor 9, partition 14, NODE_LOCAL, 7701 bytes) 
+25/05/21 11:19:28 INFO TaskSetManager: Starting task 15.0 in stage 1.0 (TID 17) (n1166, executor 5, partition 15, NODE_LOCAL, 7701 bytes) 
+25/05/21 11:19:28 INFO BlockManagerInfo: Added broadcast_5_piece0 in memory on n1166:34091 (size: 10.0 KiB, free: 1048.7 MiB)
+25/05/21 11:19:28 INFO BlockManagerInfo: Added broadcast_5_piece0 in memory on n1166:45197 (size: 10.0 KiB, free: 1048.7 MiB)
+25/05/21 11:19:28 INFO BlockManagerInfo: Added broadcast_0_piece0 in memory on n1166:34091 (size: 36.2 KiB, free: 1048.7 MiB)
+25/05/21 11:19:28 INFO BlockManagerInfo: Added broadcast_0_piece0 in memory on n1166:45197 (size: 36.2 KiB, free: 1048.7 MiB)
+25/05/21 11:19:28 INFO BlockManagerInfo: Added broadcast_5_piece0 in memory on n1166:43253 (size: 10.0 KiB, free: 1048.8 MiB)
+25/05/21 11:19:28 INFO BlockManagerInfo: Added broadcast_5_piece0 in memory on n1166:38683 (size: 10.0 KiB, free: 1048.8 MiB)
+25/05/21 11:19:28 INFO BlockManagerInfo: Added broadcast_5_piece0 in memory on n1166:37727 (size: 10.0 KiB, free: 1048.8 MiB)
+25/05/21 11:19:29 INFO BlockManagerInfo: Added broadcast_0_piece0 in memory on n1166:43253 (size: 36.2 KiB, free: 1048.8 MiB)
+25/05/21 11:19:29 INFO BlockManagerInfo: Added broadcast_0_piece0 in memory on n1166:37727 (size: 36.2 KiB, free: 1048.8 MiB)
+25/05/21 11:19:29 INFO BlockManagerInfo: Added broadcast_0_piece0 in memory on n1166:38683 (size: 36.2 KiB, free: 1048.8 MiB)
+25/05/21 11:21:10 INFO BlockManagerInfo: Added rdd_2_0 in memory on n1166:34091 (size: 44.0 MiB, free: 1004.7 MiB)
+25/05/21 11:21:10 INFO BlockManagerInfo: Added broadcast_4_piece0 in memory on n1166:34091 (size: 293.0 B, free: 1004.7 MiB)
+25/05/21 11:21:10 INFO BlockManagerInfo: Added broadcast_4_python on disk on n1166:34091 (size: 247.0 B)
+25/05/21 11:21:10 INFO BlockManagerInfo: Added broadcast_3_piece0 in memory on n1166:34091 (size: 14.4 KiB, free: 1004.7 MiB)
+25/05/21 11:21:10 INFO BlockManagerInfo: Added broadcast_3_python on disk on n1166:34091 (size: 19.7 KiB)
+25/05/21 11:21:10 INFO BlockManagerInfo: Added rdd_2_7 in memory on n1166:45197 (size: 42.9 MiB, free: 1005.9 MiB)
+25/05/21 11:21:10 INFO BlockManagerInfo: Added broadcast_4_piece0 in memory on n1166:45197 (size: 293.0 B, free: 1005.9 MiB)
+25/05/21 11:21:10 INFO BlockManagerInfo: Added broadcast_4_python on disk on n1166:45197 (size: 247.0 B)
+25/05/21 11:21:10 INFO BlockManagerInfo: Added broadcast_3_piece0 in memory on n1166:45197 (size: 14.4 KiB, free: 1005.8 MiB)
+25/05/21 11:21:10 INFO BlockManagerInfo: Added broadcast_3_python on disk on n1166:45197 (size: 19.7 KiB)
+25/05/21 11:21:12 INFO BlockManagerInfo: Added rdd_2_5 in memory on n1166:34091 (size: 43.3 MiB, free: 961.5 MiB)
+25/05/21 11:21:12 INFO BlockManagerInfo: Added rdd_2_3 in memory on n1166:38683 (size: 43.2 MiB, free: 1005.5 MiB)
+25/05/21 11:21:12 INFO BlockManagerInfo: Added broadcast_4_piece0 in memory on n1166:38683 (size: 293.0 B, free: 1005.5 MiB)
+25/05/21 11:21:12 INFO BlockManagerInfo: Added broadcast_4_python on disk on n1166:38683 (size: 247.0 B)
+25/05/21 11:21:12 INFO BlockManagerInfo: Added broadcast_3_piece0 in memory on n1166:38683 (size: 14.4 KiB, free: 1005.5 MiB)
+25/05/21 11:21:12 INFO BlockManagerInfo: Added broadcast_3_python on disk on n1166:38683 (size: 19.7 KiB)
+25/05/21 11:21:13 INFO BlockManagerInfo: Added rdd_2_2 in memory on n1166:45197 (size: 43.3 MiB, free: 962.6 MiB)
+25/05/21 11:21:13 INFO BlockManagerInfo: Added rdd_2_10 in memory on n1166:34091 (size: 44.2 MiB, free: 917.3 MiB)
+25/05/21 11:21:14 INFO BlockManagerInfo: Added rdd_2_1 in memory on n1166:37727 (size: 43.2 MiB, free: 1005.5 MiB)
+25/05/21 11:21:14 INFO BlockManagerInfo: Added rdd_2_6 in memory on n1166:37727 (size: 42.9 MiB, free: 962.6 MiB)
+25/05/21 11:21:14 INFO BlockManagerInfo: Added broadcast_4_piece0 in memory on n1166:37727 (size: 293.0 B, free: 962.6 MiB)
+25/05/21 11:21:14 INFO BlockManagerInfo: Added broadcast_4_python on disk on n1166:37727 (size: 247.0 B)
+25/05/21 11:21:14 INFO BlockManagerInfo: Added broadcast_3_piece0 in memory on n1166:37727 (size: 14.4 KiB, free: 962.6 MiB)
+25/05/21 11:21:14 INFO BlockManagerInfo: Added broadcast_3_python on disk on n1166:37727 (size: 19.7 KiB)
+25/05/21 11:21:14 INFO BlockManagerInfo: Added rdd_2_12 in memory on n1166:45197 (size: 44.4 MiB, free: 918.1 MiB)
+25/05/21 11:21:14 INFO BlockManagerInfo: Added rdd_2_4 in memory on n1166:43253 (size: 43.3 MiB, free: 1005.5 MiB)
+25/05/21 11:21:14 INFO BlockManagerInfo: Added broadcast_4_piece0 in memory on n1166:43253 (size: 293.0 B, free: 1005.5 MiB)
+25/05/21 11:21:14 INFO BlockManagerInfo: Added broadcast_4_python on disk on n1166:43253 (size: 247.0 B)
+25/05/21 11:21:14 INFO BlockManagerInfo: Added broadcast_3_piece0 in memory on n1166:43253 (size: 14.4 KiB, free: 1005.5 MiB)
+25/05/21 11:21:14 INFO BlockManagerInfo: Added broadcast_3_python on disk on n1166:43253 (size: 19.7 KiB)
+25/05/21 11:21:15 INFO BlockManagerInfo: Added rdd_2_15 in memory on n1166:34091 (size: 43.1 MiB, free: 874.2 MiB)
+25/05/21 11:21:15 INFO BlockManagerInfo: Added rdd_2_11 in memory on n1166:37727 (size: 44.4 MiB, free: 918.2 MiB)
+25/05/21 11:21:16 INFO BlockManagerInfo: Added rdd_2_8 in memory on n1166:38683 (size: 43.7 MiB, free: 961.8 MiB)
+25/05/21 11:21:17 INFO BlockManagerInfo: Added rdd_2_13 in memory on n1166:38683 (size: 44.2 MiB, free: 917.6 MiB)
+25/05/21 11:21:18 INFO BlockManagerInfo: Added rdd_2_14 in memory on n1166:43253 (size: 44.6 MiB, free: 960.8 MiB)
+25/05/21 11:21:18 INFO BlockManagerInfo: Added rdd_2_9 in memory on n1166:43253 (size: 44.0 MiB, free: 916.8 MiB)
+25/05/21 11:22:29 INFO BlockManagerInfo: Removed broadcast_2_piece0 on n1166:42113 in memory (size: 5.0 KiB, free: 1048.7 MiB)
+25/05/21 11:22:29 INFO BlockManagerInfo: Removed broadcast_2_piece0 on n1166:45197 in memory (size: 5.0 KiB, free: 918.2 MiB)
+25/05/21 11:22:29 INFO BlockManagerInfo: Removed broadcast_2_piece0 on n1166:34091 in memory (size: 5.0 KiB, free: 874.2 MiB)
+25/05/21 11:22:37 INFO TaskSetManager: Finished task 7.0 in stage 1.0 (TID 9) in 188864 ms on n1166 (executor 2) (1/16)
+25/05/21 11:22:38 INFO TaskSetManager: Finished task 0.0 in stage 1.0 (TID 2) in 190392 ms on n1166 (executor 5) (2/16)
+25/05/21 11:22:39 INFO TaskSetManager: Finished task 3.0 in stage 1.0 (TID 5) in 191344 ms on n1166 (executor 3) (3/16)
+25/05/21 11:22:40 INFO TaskSetManager: Finished task 5.0 in stage 1.0 (TID 7) in 192285 ms on n1166 (executor 5) (4/16)
+25/05/21 11:22:42 INFO TaskSetManager: Finished task 4.0 in stage 1.0 (TID 6) in 194381 ms on n1166 (executor 9) (5/16)
+25/05/21 11:22:43 INFO TaskSetManager: Finished task 2.0 in stage 1.0 (TID 4) in 195009 ms on n1166 (executor 2) (6/16)
+25/05/21 11:22:43 INFO TaskSetManager: Finished task 6.0 in stage 1.0 (TID 8) in 195225 ms on n1166 (executor 7) (7/16)
+25/05/21 11:22:43 INFO TaskSetManager: Finished task 1.0 in stage 1.0 (TID 3) in 195420 ms on n1166 (executor 7) (8/16)
+25/05/21 11:22:45 INFO TaskSetManager: Finished task 10.0 in stage 1.0 (TID 12) in 196803 ms on n1166 (executor 5) (9/16)
+25/05/21 11:22:45 INFO TaskSetManager: Finished task 11.0 in stage 1.0 (TID 13) in 197164 ms on n1166 (executor 7) (10/16)
+25/05/21 11:22:46 INFO TaskSetManager: Finished task 8.0 in stage 1.0 (TID 10) in 197697 ms on n1166 (executor 3) (11/16)
+25/05/21 11:22:46 INFO TaskSetManager: Finished task 12.0 in stage 1.0 (TID 14) in 197715 ms on n1166 (executor 2) (12/16)
+25/05/21 11:22:48 INFO TaskSetManager: Finished task 15.0 in stage 1.0 (TID 17) in 200488 ms on n1166 (executor 5) (13/16)
+25/05/21 11:22:50 INFO TaskSetManager: Finished task 13.0 in stage 1.0 (TID 15) in 202198 ms on n1166 (executor 3) (14/16)
+25/05/21 11:22:50 INFO TaskSetManager: Finished task 14.0 in stage 1.0 (TID 16) in 202279 ms on n1166 (executor 9) (15/16)
+25/05/21 11:22:51 INFO TaskSetManager: Finished task 9.0 in stage 1.0 (TID 11) in 202575 ms on n1166 (executor 9) (16/16)
+25/05/21 11:22:51 INFO YarnClusterScheduler: Removed TaskSet 1.0, whose tasks have all completed, from pool 
+25/05/21 11:22:51 INFO DAGScheduler: ShuffleMapStage 1 (reduceByKey at /tmp/hadoop-x_davsj/nm-local-dir/usercache/x_davsj/appcache/application_1747819120663_0001/container_1747819120663_0001_01_000001/bda3.py:186) finished in 202.598 s
+25/05/21 11:22:51 INFO DAGScheduler: looking for newly runnable stages
+25/05/21 11:22:51 INFO DAGScheduler: running: Set()
+25/05/21 11:22:51 INFO DAGScheduler: waiting: Set(ResultStage 2)
+25/05/21 11:22:51 INFO DAGScheduler: failed: Set()
+25/05/21 11:22:51 INFO DAGScheduler: Submitting ResultStage 2 (PythonRDD[10] at collect at /tmp/hadoop-x_davsj/nm-local-dir/usercache/x_davsj/appcache/application_1747819120663_0001/container_1747819120663_0001_01_000001/bda3.py:186), which has no missing parents
+25/05/21 11:22:51 INFO MemoryStore: Block broadcast_6 stored as values in memory (estimated size 10.9 KiB, free 1048.2 MiB)
+25/05/21 11:22:51 INFO MemoryStore: Block broadcast_6_piece0 stored as bytes in memory (estimated size 6.3 KiB, free 1048.2 MiB)
+25/05/21 11:22:51 INFO BlockManagerInfo: Added broadcast_6_piece0 in memory on n1166:42113 (size: 6.3 KiB, free: 1048.7 MiB)
+25/05/21 11:22:51 INFO SparkContext: Created broadcast 6 from broadcast at DAGScheduler.scala:1585
+25/05/21 11:22:51 INFO DAGScheduler: Submitting 16 missing tasks from ResultStage 2 (PythonRDD[10] at collect at /tmp/hadoop-x_davsj/nm-local-dir/usercache/x_davsj/appcache/application_1747819120663_0001/container_1747819120663_0001_01_000001/bda3.py:186) (first 15 tasks are for partitions Vector(0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14))
+25/05/21 11:22:51 INFO YarnClusterScheduler: Adding task set 2.0 with 16 tasks resource profile 0
+25/05/21 11:22:51 INFO TaskSetManager: Starting task 2.0 in stage 2.0 (TID 18) (n1166, executor 7, partition 2, NODE_LOCAL, 7449 bytes) 
+25/05/21 11:22:51 INFO TaskSetManager: Starting task 3.0 in stage 2.0 (TID 19) (n1166, executor 9, partition 3, NODE_LOCAL, 7449 bytes) 
+25/05/21 11:22:51 INFO TaskSetManager: Starting task 5.0 in stage 2.0 (TID 20) (n1166, executor 5, partition 5, NODE_LOCAL, 7449 bytes) 
+25/05/21 11:22:51 INFO TaskSetManager: Starting task 8.0 in stage 2.0 (TID 21) (n1166, executor 2, partition 8, NODE_LOCAL, 7449 bytes) 
+25/05/21 11:22:51 INFO TaskSetManager: Starting task 9.0 in stage 2.0 (TID 22) (n1166, executor 3, partition 9, NODE_LOCAL, 7449 bytes) 
+25/05/21 11:22:51 INFO TaskSetManager: Starting task 10.0 in stage 2.0 (TID 23) (n1166, executor 7, partition 10, NODE_LOCAL, 7449 bytes) 
+25/05/21 11:22:51 INFO TaskSetManager: Starting task 11.0 in stage 2.0 (TID 24) (n1166, executor 9, partition 11, NODE_LOCAL, 7449 bytes) 
+25/05/21 11:22:51 INFO TaskSetManager: Starting task 13.0 in stage 2.0 (TID 25) (n1166, executor 5, partition 13, NODE_LOCAL, 7449 bytes) 
+25/05/21 11:22:51 INFO TaskSetManager: Starting task 14.0 in stage 2.0 (TID 26) (n1166, executor 2, partition 14, NODE_LOCAL, 7449 bytes) 
+25/05/21 11:22:51 INFO TaskSetManager: Starting task 0.0 in stage 2.0 (TID 27) (n1166, executor 7, partition 0, PROCESS_LOCAL, 7449 bytes) 
+25/05/21 11:22:51 INFO TaskSetManager: Starting task 1.0 in stage 2.0 (TID 28) (n1171, executor 4, partition 1, PROCESS_LOCAL, 7449 bytes) 
+25/05/21 11:22:51 INFO TaskSetManager: Starting task 4.0 in stage 2.0 (TID 29) (n1166, executor 9, partition 4, PROCESS_LOCAL, 7449 bytes) 
+25/05/21 11:22:51 INFO TaskSetManager: Starting task 6.0 in stage 2.0 (TID 30) (n1166, executor 5, partition 6, PROCESS_LOCAL, 7449 bytes) 
+25/05/21 11:22:51 INFO TaskSetManager: Starting task 7.0 in stage 2.0 (TID 31) (n1166, executor 2, partition 7, PROCESS_LOCAL, 7449 bytes) 
+25/05/21 11:22:51 INFO TaskSetManager: Starting task 12.0 in stage 2.0 (TID 32) (n1171, executor 6, partition 12, PROCESS_LOCAL, 7449 bytes) 
+25/05/21 11:22:51 INFO TaskSetManager: Starting task 15.0 in stage 2.0 (TID 33) (n1171, executor 8, partition 15, PROCESS_LOCAL, 7449 bytes) 
+25/05/21 11:22:51 INFO BlockManagerInfo: Added broadcast_6_piece0 in memory on n1166:34091 (size: 6.3 KiB, free: 874.2 MiB)
+25/05/21 11:22:51 INFO BlockManagerInfo: Added broadcast_6_piece0 in memory on n1166:45197 (size: 6.3 KiB, free: 918.1 MiB)
+25/05/21 11:22:51 INFO BlockManagerInfo: Added broadcast_6_piece0 in memory on n1166:43253 (size: 6.3 KiB, free: 916.8 MiB)
+25/05/21 11:22:51 INFO BlockManagerInfo: Added broadcast_6_piece0 in memory on n1166:38683 (size: 6.3 KiB, free: 917.6 MiB)
+25/05/21 11:22:51 INFO BlockManagerInfo: Added broadcast_6_piece0 in memory on n1166:37727 (size: 6.3 KiB, free: 918.2 MiB)
+25/05/21 11:22:51 INFO MapOutputTrackerMasterEndpoint: Asked to send map output locations for shuffle 0 to 10.28.11.66:35354
+25/05/21 11:22:51 INFO MapOutputTrackerMasterEndpoint: Asked to send map output locations for shuffle 0 to 10.28.11.66:42292
+25/05/21 11:22:51 INFO MapOutputTrackerMasterEndpoint: Asked to send map output locations for shuffle 0 to 10.28.11.66:35332
+25/05/21 11:22:51 INFO MapOutputTrackerMasterEndpoint: Asked to send map output locations for shuffle 0 to 10.28.11.66:35380
+25/05/21 11:22:51 INFO MapOutputTrackerMasterEndpoint: Asked to send map output locations for shuffle 0 to 10.28.11.66:35392
+25/05/21 11:22:51 INFO TaskSetManager: Finished task 6.0 in stage 2.0 (TID 30) in 161 ms on n1166 (executor 5) (1/16)
+25/05/21 11:22:51 INFO BlockManagerInfo: Added broadcast_6_piece0 in memory on n1171:38713 (size: 6.3 KiB, free: 1048.8 MiB)
+25/05/21 11:22:51 INFO TaskSetManager: Finished task 7.0 in stage 2.0 (TID 31) in 172 ms on n1166 (executor 2) (2/16)
+25/05/21 11:22:51 INFO TaskSetManager: Finished task 4.0 in stage 2.0 (TID 29) in 174 ms on n1166 (executor 9) (3/16)
+25/05/21 11:22:51 INFO BlockManagerInfo: Added broadcast_6_piece0 in memory on n1171:33849 (size: 6.3 KiB, free: 1048.8 MiB)
+25/05/21 11:22:51 INFO TaskSetManager: Finished task 0.0 in stage 2.0 (TID 27) in 190 ms on n1166 (executor 7) (4/16)
+25/05/21 11:22:51 INFO BlockManagerInfo: Added broadcast_6_piece0 in memory on n1171:33475 (size: 6.3 KiB, free: 1048.8 MiB)
+25/05/21 11:22:51 INFO TaskSetManager: Finished task 5.0 in stage 2.0 (TID 20) in 211 ms on n1166 (executor 5) (5/16)
+25/05/21 11:22:51 INFO TaskSetManager: Finished task 13.0 in stage 2.0 (TID 25) in 213 ms on n1166 (executor 5) (6/16)
+25/05/21 11:22:51 INFO TaskSetManager: Finished task 14.0 in stage 2.0 (TID 26) in 219 ms on n1166 (executor 2) (7/16)
+25/05/21 11:22:51 INFO TaskSetManager: Finished task 8.0 in stage 2.0 (TID 21) in 220 ms on n1166 (executor 2) (8/16)
+25/05/21 11:22:51 INFO TaskSetManager: Finished task 9.0 in stage 2.0 (TID 22) in 225 ms on n1166 (executor 3) (9/16)
+25/05/21 11:22:51 INFO TaskSetManager: Finished task 11.0 in stage 2.0 (TID 24) in 229 ms on n1166 (executor 9) (10/16)
+25/05/21 11:22:51 INFO TaskSetManager: Finished task 3.0 in stage 2.0 (TID 19) in 231 ms on n1166 (executor 9) (11/16)
+25/05/21 11:22:51 INFO TaskSetManager: Finished task 2.0 in stage 2.0 (TID 18) in 238 ms on n1166 (executor 7) (12/16)
+25/05/21 11:22:51 INFO TaskSetManager: Finished task 10.0 in stage 2.0 (TID 23) in 239 ms on n1166 (executor 7) (13/16)
+25/05/21 11:22:51 INFO MapOutputTrackerMasterEndpoint: Asked to send map output locations for shuffle 0 to 10.28.11.71:59194
+25/05/21 11:22:51 INFO MapOutputTrackerMasterEndpoint: Asked to send map output locations for shuffle 0 to 10.28.11.71:59180
+25/05/21 11:22:51 INFO MapOutputTrackerMasterEndpoint: Asked to send map output locations for shuffle 0 to 10.28.11.71:59162
+25/05/21 11:22:52 INFO TaskSetManager: Finished task 15.0 in stage 2.0 (TID 33) in 1142 ms on n1171 (executor 8) (14/16)
+25/05/21 11:22:52 INFO TaskSetManager: Finished task 12.0 in stage 2.0 (TID 32) in 1165 ms on n1171 (executor 6) (15/16)
+25/05/21 11:22:52 INFO TaskSetManager: Finished task 1.0 in stage 2.0 (TID 28) in 1188 ms on n1171 (executor 4) (16/16)
+25/05/21 11:22:52 INFO YarnClusterScheduler: Removed TaskSet 2.0, whose tasks have all completed, from pool 
+25/05/21 11:22:52 INFO DAGScheduler: ResultStage 2 (collect at /tmp/hadoop-x_davsj/nm-local-dir/usercache/x_davsj/appcache/application_1747819120663_0001/container_1747819120663_0001_01_000001/bda3.py:186) finished in 1.200 s
+25/05/21 11:22:52 INFO DAGScheduler: Job 1 is finished. Cancelling potential speculative or zombie tasks for this job
+25/05/21 11:22:52 INFO YarnClusterScheduler: Killing all running tasks in stage 2: Stage finished
+25/05/21 11:22:52 INFO DAGScheduler: Job 1 finished: collect at /tmp/hadoop-x_davsj/nm-local-dir/usercache/x_davsj/appcache/application_1747819120663_0001/container_1747819120663_0001_01_000001/bda3.py:186, took 203.840467 s
+25/05/21 11:22:52 INFO ApplicationMaster: Final app status: SUCCEEDED, exitCode: 0
+25/05/21 11:22:52 INFO SparkContext: Invoking stop() from shutdown hook
+25/05/21 11:22:52 INFO SparkContext: SparkContext is stopping with exitCode 0.
+25/05/21 11:22:52 INFO SparkUI: Stopped Spark web UI at http://n1166:45363
+25/05/21 11:22:52 INFO YarnClusterSchedulerBackend: Shutting down all executors
+25/05/21 11:22:52 INFO YarnSchedulerBackend$YarnDriverEndpoint: Asking each executor to shut down
+25/05/21 11:22:52 INFO MapOutputTrackerMasterEndpoint: MapOutputTrackerMasterEndpoint stopped!
+25/05/21 11:22:52 INFO MemoryStore: MemoryStore cleared
+25/05/21 11:22:52 INFO BlockManager: BlockManager stopped
+25/05/21 11:22:52 INFO BlockManagerMaster: BlockManagerMaster stopped
+25/05/21 11:22:52 INFO OutputCommitCoordinator$OutputCommitCoordinatorEndpoint: OutputCommitCoordinator stopped!
+25/05/21 11:22:52 INFO SparkContext: Successfully stopped SparkContext
+25/05/21 11:22:52 INFO ApplicationMaster: Unregistering ApplicationMaster with SUCCEEDED
+25/05/21 11:22:52 INFO AMRMClientImpl: Waiting for application to be successfully unregistered.
+25/05/21 11:22:52 INFO ApplicationMaster: Deleting staging directory hdfs://n1166:9000/user/x_davsj/.sparkStaging/application_1747819120663_0001
+25/05/21 11:22:52 INFO ShutdownHookManager: Shutdown hook called
+25/05/21 11:22:52 INFO ShutdownHookManager: Deleting directory /tmp/hadoop-x_davsj/nm-local-dir/usercache/x_davsj/appcache/application_1747819120663_0001/spark-4e595f8c-7408-43df-a65f-1a14e0d34fb0
+25/05/21 11:22:52 INFO ShutdownHookManager: Deleting directory /tmp/hadoop-x_davsj/nm-local-dir/usercache/x_davsj/appcache/application_1747819120663_0001/spark-4e595f8c-7408-43df-a65f-1a14e0d34fb0/pyspark-2355bb19-a1e8-4bab-8e9e-4034a556c328
+
+End of LogType:stderr
+***********************************************************************
+
+Container: container_1747819120663_0001_01_000001 on n1166_36773
+LogAggregationType: AGGREGATED
+================================================================
+LogType:stderr
+LogLastModifiedTime:ons maj 21 11:22:53 +0200 2025
+LogLength:14405
+LogContents:
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+25/05/21 11:19:21 INFO CoarseGrainedExecutorBackend: Started daemon with process name: 794956@n1166
+25/05/21 11:19:21 INFO SignalUtils: Registering signal handler for TERM
+25/05/21 11:19:21 INFO SignalUtils: Registering signal handler for HUP
+25/05/21 11:19:21 INFO SignalUtils: Registering signal handler for INT
+25/05/21 11:19:22 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+25/05/21 11:19:22 INFO SecurityManager: Changing view acls to: x_davsj
+25/05/21 11:19:22 INFO SecurityManager: Changing modify acls to: x_davsj
+25/05/21 11:19:22 INFO SecurityManager: Changing view acls groups to: 
+25/05/21 11:19:22 INFO SecurityManager: Changing modify acls groups to: 
+25/05/21 11:19:22 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: x_davsj; groups with view permissions: EMPTY; users with modify permissions: x_davsj; groups with modify permissions: EMPTY
+25/05/21 11:19:22 INFO TransportClientFactory: Successfully created connection to n1166/10.28.11.66:36395 after 55 ms (0 ms spent in bootstraps)
+25/05/21 11:19:22 INFO SecurityManager: Changing view acls to: x_davsj
+25/05/21 11:19:22 INFO SecurityManager: Changing modify acls to: x_davsj
+25/05/21 11:19:22 INFO SecurityManager: Changing view acls groups to: 
+25/05/21 11:19:22 INFO SecurityManager: Changing modify acls groups to: 
+25/05/21 11:19:22 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: x_davsj; groups with view permissions: EMPTY; users with modify permissions: x_davsj; groups with modify permissions: EMPTY
+25/05/21 11:19:22 INFO TransportClientFactory: Successfully created connection to n1166/10.28.11.66:36395 after 2 ms (0 ms spent in bootstraps)
+25/05/21 11:19:22 INFO DiskBlockManager: Created local directory at /tmp/hadoop-x_davsj/nm-local-dir/usercache/x_davsj/appcache/application_1747819120663_0001/blockmgr-d0a83101-7c05-48e1-8864-72a90739b24a
+25/05/21 11:19:22 INFO MemoryStore: MemoryStore started with capacity 1048.8 MiB
+25/05/21 11:19:22 INFO YarnCoarseGrainedExecutorBackend: Connecting to driver: spark://CoarseGrainedScheduler@n1166:36395
+25/05/21 11:19:22 INFO ResourceUtils: ==============================================================
+25/05/21 11:19:22 INFO ResourceUtils: No custom resources configured for spark.executor.
+25/05/21 11:19:22 INFO ResourceUtils: ==============================================================
+25/05/21 11:19:23 INFO YarnCoarseGrainedExecutorBackend: Successfully registered with driver
+25/05/21 11:19:23 INFO Executor: Starting executor ID 5 on host n1166
+25/05/21 11:19:23 INFO Executor: OS info Linux, 5.14.0-503.40.1.el9_5.x86_64, amd64
+25/05/21 11:19:23 INFO Executor: Java version 11.0.18
+25/05/21 11:19:23 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 34091.
+25/05/21 11:19:23 INFO NettyBlockTransferService: Server created on n1166:34091
+25/05/21 11:19:23 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+25/05/21 11:19:23 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(5, n1166, 34091, None)
+25/05/21 11:19:23 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(5, n1166, 34091, None)
+25/05/21 11:19:23 INFO BlockManager: Initialized BlockManager: BlockManagerId(5, n1166, 34091, None)
+25/05/21 11:19:23 INFO Executor: Starting executor with user classpath (userClassPathFirst = false): 'file:/tmp/hadoop-x_davsj/nm-local-dir/usercache/x_davsj/appcache/application_1747819120663_0001/container_1747819120663_0001_01_000006/__app__.jar,file:/tmp/hadoop-x_davsj/nm-local-dir/usercache/x_davsj/appcache/application_1747819120663_0001/container_1747819120663_0001_01_000006/__app__.jar'
+25/05/21 11:19:23 INFO Executor: Created or updated repl class loader org.apache.spark.util.MutableURLClassLoader@7117e3be for default.
+25/05/21 11:19:26 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 0
+25/05/21 11:19:26 INFO Executor: Running task 0.0 in stage 0.0 (TID 0)
+25/05/21 11:19:26 INFO TorrentBroadcast: Started reading broadcast variable 2 with 1 pieces (estimated total size 4.0 MiB)
+25/05/21 11:19:26 INFO TransportClientFactory: Successfully created connection to n1166/10.28.11.66:42113 after 2 ms (0 ms spent in bootstraps)
+25/05/21 11:19:26 INFO MemoryStore: Block broadcast_2_piece0 stored as bytes in memory (estimated size 5.0 KiB, free 1048.8 MiB)
+25/05/21 11:19:26 INFO TorrentBroadcast: Reading broadcast variable 2 took 108 ms
+25/05/21 11:19:27 INFO MemoryStore: Block broadcast_2 stored as values in memory (estimated size 8.4 KiB, free 1048.8 MiB)
+25/05/21 11:19:27 INFO HadoopRDD: Input split: hdfs://n1166:9000/user/x_davsj/BDA/input/stations.csv:0+33849
+25/05/21 11:19:27 INFO TorrentBroadcast: Started reading broadcast variable 1 with 1 pieces (estimated total size 4.0 MiB)
+25/05/21 11:19:27 INFO MemoryStore: Block broadcast_1_piece0 stored as bytes in memory (estimated size 36.2 KiB, free 1048.8 MiB)
+25/05/21 11:19:27 INFO TorrentBroadcast: Reading broadcast variable 1 took 8 ms
+25/05/21 11:19:27 INFO MemoryStore: Block broadcast_1 stored as values in memory (estimated size 445.7 KiB, free 1048.3 MiB)
+25/05/21 11:19:28 INFO LineRecordReader: Found UTF-8 BOM and skipped it
+25/05/21 11:19:28 INFO PythonRunner: Times: total = 527, boot = 442, init = 83, finish = 2
+25/05/21 11:19:28 INFO Executor: Finished task 0.0 in stage 0.0 (TID 0). 12600 bytes result sent to driver
+25/05/21 11:19:28 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 2
+25/05/21 11:19:28 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 7
+25/05/21 11:19:28 INFO Executor: Running task 0.0 in stage 1.0 (TID 2)
+25/05/21 11:19:28 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 12
+25/05/21 11:19:28 INFO Executor: Running task 5.0 in stage 1.0 (TID 7)
+25/05/21 11:19:28 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 17
+25/05/21 11:19:28 INFO Executor: Running task 10.0 in stage 1.0 (TID 12)
+25/05/21 11:19:28 INFO Executor: Running task 15.0 in stage 1.0 (TID 17)
+25/05/21 11:19:28 INFO TorrentBroadcast: Started reading broadcast variable 5 with 1 pieces (estimated total size 4.0 MiB)
+25/05/21 11:19:28 INFO MemoryStore: Block broadcast_5_piece0 stored as bytes in memory (estimated size 10.0 KiB, free 1048.3 MiB)
+25/05/21 11:19:28 INFO TorrentBroadcast: Reading broadcast variable 5 took 10 ms
+25/05/21 11:19:28 INFO MemoryStore: Block broadcast_5 stored as values in memory (estimated size 17.8 KiB, free 1048.3 MiB)
+25/05/21 11:19:28 INFO HadoopRDD: Input split: hdfs://n1166:9000/user/x_davsj/BDA/input/temperature-readings.csv:1342177280+134217728
+25/05/21 11:19:28 INFO HadoopRDD: Input split: hdfs://n1166:9000/user/x_davsj/BDA/input/temperature-readings.csv:0+134217728
+25/05/21 11:19:28 INFO HadoopRDD: Input split: hdfs://n1166:9000/user/x_davsj/BDA/input/temperature-readings.csv:671088640+134217728
+25/05/21 11:19:28 INFO HadoopRDD: Input split: hdfs://n1166:9000/user/x_davsj/BDA/input/temperature-readings.csv:2013265920+133515315
+25/05/21 11:19:28 INFO TorrentBroadcast: Started reading broadcast variable 0 with 1 pieces (estimated total size 4.0 MiB)
+25/05/21 11:19:28 INFO MemoryStore: Block broadcast_0_piece0 stored as bytes in memory (estimated size 36.2 KiB, free 1048.3 MiB)
+25/05/21 11:19:28 INFO TorrentBroadcast: Reading broadcast variable 0 took 10 ms
+25/05/21 11:19:28 INFO MemoryStore: Block broadcast_0 stored as values in memory (estimated size 445.7 KiB, free 1047.8 MiB)
+25/05/21 11:19:28 INFO LineRecordReader: Found UTF-8 BOM and skipped it
+25/05/21 11:21:10 INFO PythonRunner: Times: total = 101866, boot = -345, init = 358, finish = 101853
+25/05/21 11:21:10 INFO MemoryStore: Block rdd_2_0 stored as values in memory (estimated size 44.0 MiB, free 1003.8 MiB)
+25/05/21 11:21:10 INFO TorrentBroadcast: Started reading broadcast variable 4 with 1 pieces (estimated total size 4.0 MiB)
+25/05/21 11:21:10 INFO MemoryStore: Block broadcast_4_piece0 stored as bytes in memory (estimated size 293.0 B, free 1003.8 MiB)
+25/05/21 11:21:10 INFO TorrentBroadcast: Reading broadcast variable 4 took 11 ms
+25/05/21 11:21:10 INFO MemoryStore: Block broadcast_4 stored as values in memory (estimated size 264.0 B, free 1003.8 MiB)
+25/05/21 11:21:10 INFO TorrentBroadcast: Started reading broadcast variable 3 with 1 pieces (estimated total size 4.0 MiB)
+25/05/21 11:21:10 INFO MemoryStore: Block broadcast_3_piece0 stored as bytes in memory (estimated size 14.4 KiB, free 1003.8 MiB)
+25/05/21 11:21:10 INFO TorrentBroadcast: Reading broadcast variable 3 took 5 ms
+25/05/21 11:21:10 INFO MemoryStore: Block broadcast_3 stored as values in memory (estimated size 264.0 B, free 1003.8 MiB)
+25/05/21 11:21:12 INFO PythonRunner: Times: total = 103766, boot = 5, init = 26, finish = 103735
+25/05/21 11:21:12 INFO MemoryStore: Block rdd_2_5 stored as values in memory (estimated size 43.3 MiB, free 960.6 MiB)
+25/05/21 11:21:13 INFO PythonRunner: Times: total = 105380, boot = 7, init = 23, finish = 105350
+25/05/21 11:21:13 INFO MemoryStore: Block rdd_2_10 stored as values in memory (estimated size 44.2 MiB, free 916.4 MiB)
+25/05/21 11:21:15 INFO PythonRunner: Times: total = 106796, boot = 13, init = 19, finish = 106764
+25/05/21 11:21:15 INFO MemoryStore: Block rdd_2_15 stored as values in memory (estimated size 43.1 MiB, free 873.3 MiB)
+25/05/21 11:22:38 INFO PythonRunner: Times: total = 88315, boot = -8, init = 48, finish = 88275
+25/05/21 11:22:38 INFO Executor: Finished task 0.0 in stage 1.0 (TID 2). 1626 bytes result sent to driver
+25/05/21 11:22:40 INFO PythonRunner: Times: total = 88347, boot = 6, init = 0, finish = 88341
+25/05/21 11:22:40 INFO Executor: Finished task 5.0 in stage 1.0 (TID 7). 1626 bytes result sent to driver
+25/05/21 11:22:45 INFO PythonRunner: Times: total = 91260, boot = 4, init = 1, finish = 91255
+25/05/21 11:22:45 INFO Executor: Finished task 10.0 in stage 1.0 (TID 12). 1626 bytes result sent to driver
+25/05/21 11:22:48 INFO PythonRunner: Times: total = 93534, boot = 10, init = 1, finish = 93523
+25/05/21 11:22:48 INFO Executor: Finished task 15.0 in stage 1.0 (TID 17). 1626 bytes result sent to driver
+25/05/21 11:22:51 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 20
+25/05/21 11:22:51 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 25
+25/05/21 11:22:51 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 30
+25/05/21 11:22:51 INFO Executor: Running task 5.0 in stage 2.0 (TID 20)
+25/05/21 11:22:51 INFO Executor: Running task 13.0 in stage 2.0 (TID 25)
+25/05/21 11:22:51 INFO Executor: Running task 6.0 in stage 2.0 (TID 30)
+25/05/21 11:22:51 INFO MapOutputTrackerWorker: Updating epoch to 1 and clearing cache
+25/05/21 11:22:51 INFO TorrentBroadcast: Started reading broadcast variable 6 with 1 pieces (estimated total size 4.0 MiB)
+25/05/21 11:22:51 INFO MemoryStore: Block broadcast_6_piece0 stored as bytes in memory (estimated size 6.3 KiB, free 873.3 MiB)
+25/05/21 11:22:51 INFO TorrentBroadcast: Reading broadcast variable 6 took 7 ms
+25/05/21 11:22:51 INFO MemoryStore: Block broadcast_6 stored as values in memory (estimated size 10.9 KiB, free 873.3 MiB)
+25/05/21 11:22:51 INFO MapOutputTrackerWorker: Don't have map outputs for shuffle 0, fetching them
+25/05/21 11:22:51 INFO MapOutputTrackerWorker: Don't have map outputs for shuffle 0, fetching them
+25/05/21 11:22:51 INFO MapOutputTrackerWorker: Don't have map outputs for shuffle 0, fetching them
+25/05/21 11:22:51 INFO MapOutputTrackerWorker: Doing the fetch; tracker endpoint = NettyRpcEndpointRef(spark://MapOutputTracker@n1166:36395)
+25/05/21 11:22:51 INFO MapOutputTrackerWorker: Got the map output locations
+25/05/21 11:22:51 INFO ShuffleBlockFetcherIterator: Getting 16 (1872.0 B) non-empty blocks including 4 (468.0 B) local and 12 (1404.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+25/05/21 11:22:51 INFO ShuffleBlockFetcherIterator: Getting 16 (1872.0 B) non-empty blocks including 4 (468.0 B) local and 12 (1404.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+25/05/21 11:22:51 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 8 ms
+25/05/21 11:22:51 INFO ShuffleBlockFetcherIterator: Getting 0 (0.0 B) non-empty blocks including 0 (0.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+25/05/21 11:22:51 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 16 ms
+25/05/21 11:22:51 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 16 ms
+25/05/21 11:22:51 INFO PythonRunner: Times: total = 14, boot = -12400, init = 12414, finish = 0
+25/05/21 11:22:51 INFO Executor: Finished task 6.0 in stage 2.0 (TID 30). 2014 bytes result sent to driver
+25/05/21 11:22:51 INFO TransportClientFactory: Successfully created connection to n1166/10.28.11.66:38683 after 5 ms (0 ms spent in bootstraps)
+25/05/21 11:22:51 INFO TransportClientFactory: Successfully created connection to n1166/10.28.11.66:37727 after 3 ms (0 ms spent in bootstraps)
+25/05/21 11:22:51 INFO TransportClientFactory: Successfully created connection to n1166/10.28.11.66:43253 after 11 ms (0 ms spent in bootstraps)
+25/05/21 11:22:51 INFO TransportClientFactory: Successfully created connection to n1166/10.28.11.66:45197 after 3 ms (0 ms spent in bootstraps)
+25/05/21 11:22:51 INFO PythonRunner: Times: total = 16, boot = -5999, init = 6015, finish = 0
+25/05/21 11:22:51 INFO PythonRunner: Times: total = 20, boot = -10524, init = 10544, finish = 0
+25/05/21 11:22:51 INFO Executor: Finished task 5.0 in stage 2.0 (TID 20). 2104 bytes result sent to driver
+25/05/21 11:22:51 INFO Executor: Finished task 13.0 in stage 2.0 (TID 25). 2104 bytes result sent to driver
+25/05/21 11:22:52 INFO YarnCoarseGrainedExecutorBackend: Driver commanded a shutdown
+25/05/21 11:22:52 INFO MemoryStore: MemoryStore cleared
+25/05/21 11:22:52 INFO BlockManager: BlockManager stopped
+25/05/21 11:22:52 INFO ShutdownHookManager: Shutdown hook called
+25/05/21 11:22:52 INFO ShutdownHookManager: Deleting directory /tmp/hadoop-x_davsj/nm-local-dir/usercache/x_davsj/appcache/application_1747819120663_0001/spark-30cb2eb3-5f71-43d5-9375-e6fe36dd122e
+
+End of LogType:stderr
+***********************************************************************
+
+Container: container_1747819120663_0001_01_000006 on n1166_36773
+LogAggregationType: AGGREGATED
+================================================================
+LogType:stderr
+LogLastModifiedTime:ons maj 21 11:22:53 +0200 2025
+LogLength:10720
+LogContents:
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+25/05/21 11:19:20 INFO CoarseGrainedExecutorBackend: Started daemon with process name: 794851@n1166
+25/05/21 11:19:20 INFO SignalUtils: Registering signal handler for TERM
+25/05/21 11:19:20 INFO SignalUtils: Registering signal handler for HUP
+25/05/21 11:19:20 INFO SignalUtils: Registering signal handler for INT
+25/05/21 11:19:20 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+25/05/21 11:19:20 INFO SecurityManager: Changing view acls to: x_davsj
+25/05/21 11:19:20 INFO SecurityManager: Changing modify acls to: x_davsj
+25/05/21 11:19:20 INFO SecurityManager: Changing view acls groups to: 
+25/05/21 11:19:20 INFO SecurityManager: Changing modify acls groups to: 
+25/05/21 11:19:20 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: x_davsj; groups with view permissions: EMPTY; users with modify permissions: x_davsj; groups with modify permissions: EMPTY
+25/05/21 11:19:20 INFO TransportClientFactory: Successfully created connection to n1166/10.28.11.66:36395 after 58 ms (0 ms spent in bootstraps)
+25/05/21 11:19:21 INFO SecurityManager: Changing view acls to: x_davsj
+25/05/21 11:19:21 INFO SecurityManager: Changing modify acls to: x_davsj
+25/05/21 11:19:21 INFO SecurityManager: Changing view acls groups to: 
+25/05/21 11:19:21 INFO SecurityManager: Changing modify acls groups to: 
+25/05/21 11:19:21 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: x_davsj; groups with view permissions: EMPTY; users with modify permissions: x_davsj; groups with modify permissions: EMPTY
+25/05/21 11:19:21 INFO TransportClientFactory: Successfully created connection to n1166/10.28.11.66:36395 after 2 ms (0 ms spent in bootstraps)
+25/05/21 11:19:21 INFO DiskBlockManager: Created local directory at /tmp/hadoop-x_davsj/nm-local-dir/usercache/x_davsj/appcache/application_1747819120663_0001/blockmgr-fd5ffb48-420a-440f-9806-f747f06d7906
+25/05/21 11:19:21 INFO MemoryStore: MemoryStore started with capacity 1048.8 MiB
+25/05/21 11:19:21 INFO YarnCoarseGrainedExecutorBackend: Connecting to driver: spark://CoarseGrainedScheduler@n1166:36395
+25/05/21 11:19:21 INFO ResourceUtils: ==============================================================
+25/05/21 11:19:21 INFO ResourceUtils: No custom resources configured for spark.executor.
+25/05/21 11:19:21 INFO ResourceUtils: ==============================================================
+25/05/21 11:19:21 INFO YarnCoarseGrainedExecutorBackend: Successfully registered with driver
+25/05/21 11:19:21 INFO Executor: Starting executor ID 3 on host n1166
+25/05/21 11:19:21 INFO Executor: OS info Linux, 5.14.0-503.40.1.el9_5.x86_64, amd64
+25/05/21 11:19:21 INFO Executor: Java version 11.0.18
+25/05/21 11:19:21 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 38683.
+25/05/21 11:19:21 INFO NettyBlockTransferService: Server created on n1166:38683
+25/05/21 11:19:21 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+25/05/21 11:19:21 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(3, n1166, 38683, None)
+25/05/21 11:19:21 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(3, n1166, 38683, None)
+25/05/21 11:19:21 INFO BlockManager: Initialized BlockManager: BlockManagerId(3, n1166, 38683, None)
+25/05/21 11:19:21 INFO Executor: Starting executor with user classpath (userClassPathFirst = false): 'file:/tmp/hadoop-x_davsj/nm-local-dir/usercache/x_davsj/appcache/application_1747819120663_0001/container_1747819120663_0001_01_000004/__app__.jar,file:/tmp/hadoop-x_davsj/nm-local-dir/usercache/x_davsj/appcache/application_1747819120663_0001/container_1747819120663_0001_01_000004/__app__.jar'
+25/05/21 11:19:21 INFO Executor: Created or updated repl class loader org.apache.spark.util.MutableURLClassLoader@24a7a6ec for default.
+25/05/21 11:19:28 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 5
+25/05/21 11:19:28 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 10
+25/05/21 11:19:28 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 15
+25/05/21 11:19:28 INFO Executor: Running task 13.0 in stage 1.0 (TID 15)
+25/05/21 11:19:28 INFO Executor: Running task 8.0 in stage 1.0 (TID 10)
+25/05/21 11:19:28 INFO Executor: Running task 3.0 in stage 1.0 (TID 5)
+25/05/21 11:19:28 INFO TorrentBroadcast: Started reading broadcast variable 5 with 1 pieces (estimated total size 4.0 MiB)
+25/05/21 11:19:28 INFO TransportClientFactory: Successfully created connection to n1166/10.28.11.66:34091 after 8 ms (0 ms spent in bootstraps)
+25/05/21 11:19:28 INFO MemoryStore: Block broadcast_5_piece0 stored as bytes in memory (estimated size 10.0 KiB, free 1048.8 MiB)
+25/05/21 11:19:28 INFO TorrentBroadcast: Reading broadcast variable 5 took 143 ms
+25/05/21 11:19:28 INFO MemoryStore: Block broadcast_5 stored as values in memory (estimated size 17.8 KiB, free 1048.8 MiB)
+25/05/21 11:19:29 INFO HadoopRDD: Input split: hdfs://n1166:9000/user/x_davsj/BDA/input/temperature-readings.csv:1744830464+134217728
+25/05/21 11:19:29 INFO HadoopRDD: Input split: hdfs://n1166:9000/user/x_davsj/BDA/input/temperature-readings.csv:1073741824+134217728
+25/05/21 11:19:29 INFO HadoopRDD: Input split: hdfs://n1166:9000/user/x_davsj/BDA/input/temperature-readings.csv:402653184+134217728
+25/05/21 11:19:29 INFO TorrentBroadcast: Started reading broadcast variable 0 with 1 pieces (estimated total size 4.0 MiB)
+25/05/21 11:19:29 INFO TransportClientFactory: Successfully created connection to n1166/10.28.11.66:45197 after 2 ms (0 ms spent in bootstraps)
+25/05/21 11:19:29 INFO MemoryStore: Block broadcast_0_piece0 stored as bytes in memory (estimated size 36.2 KiB, free 1048.7 MiB)
+25/05/21 11:19:29 INFO TorrentBroadcast: Reading broadcast variable 0 took 17 ms
+25/05/21 11:19:29 INFO MemoryStore: Block broadcast_0 stored as values in memory (estimated size 445.7 KiB, free 1048.3 MiB)
+25/05/21 11:21:12 INFO PythonRunner: Times: total = 102838, boot = 492, init = 59, finish = 102287
+25/05/21 11:21:12 INFO MemoryStore: Block rdd_2_3 stored as values in memory (estimated size 43.2 MiB, free 1005.1 MiB)
+25/05/21 11:21:12 INFO TorrentBroadcast: Started reading broadcast variable 4 with 1 pieces (estimated total size 4.0 MiB)
+25/05/21 11:21:12 INFO MemoryStore: Block broadcast_4_piece0 stored as bytes in memory (estimated size 293.0 B, free 1005.1 MiB)
+25/05/21 11:21:12 INFO TorrentBroadcast: Reading broadcast variable 4 took 9 ms
+25/05/21 11:21:12 INFO MemoryStore: Block broadcast_4 stored as values in memory (estimated size 264.0 B, free 1005.1 MiB)
+25/05/21 11:21:12 INFO TorrentBroadcast: Started reading broadcast variable 3 with 1 pieces (estimated total size 4.0 MiB)
+25/05/21 11:21:12 INFO TransportClientFactory: Successfully created connection to n1166/10.28.11.66:42113 after 1 ms (0 ms spent in bootstraps)
+25/05/21 11:21:12 INFO MemoryStore: Block broadcast_3_piece0 stored as bytes in memory (estimated size 14.4 KiB, free 1005.1 MiB)
+25/05/21 11:21:12 INFO TorrentBroadcast: Reading broadcast variable 3 took 11 ms
+25/05/21 11:21:12 INFO MemoryStore: Block broadcast_3 stored as values in memory (estimated size 264.0 B, free 1005.1 MiB)
+25/05/21 11:21:16 INFO PythonRunner: Times: total = 106456, boot = 496, init = 48, finish = 105912
+25/05/21 11:21:16 INFO MemoryStore: Block rdd_2_8 stored as values in memory (estimated size 43.7 MiB, free 961.3 MiB)
+25/05/21 11:21:17 INFO PythonRunner: Times: total = 108101, boot = 489, init = 52, finish = 107560
+25/05/21 11:21:17 INFO MemoryStore: Block rdd_2_13 stored as values in memory (estimated size 44.2 MiB, free 917.1 MiB)
+25/05/21 11:22:39 INFO PythonRunner: Times: total = 87126, boot = -17, init = 61, finish = 87082
+25/05/21 11:22:39 INFO Executor: Finished task 3.0 in stage 1.0 (TID 5). 1669 bytes result sent to driver
+25/05/21 11:22:46 INFO PythonRunner: Times: total = 89921, boot = 0, init = 2, finish = 89919
+25/05/21 11:22:46 INFO Executor: Finished task 8.0 in stage 1.0 (TID 10). 1626 bytes result sent to driver
+25/05/21 11:22:50 INFO PythonRunner: Times: total = 92790, boot = 3, init = 1, finish = 92786
+25/05/21 11:22:50 INFO Executor: Finished task 13.0 in stage 1.0 (TID 15). 1626 bytes result sent to driver
+25/05/21 11:22:51 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 22
+25/05/21 11:22:51 INFO Executor: Running task 9.0 in stage 2.0 (TID 22)
+25/05/21 11:22:51 INFO MapOutputTrackerWorker: Updating epoch to 1 and clearing cache
+25/05/21 11:22:51 INFO TorrentBroadcast: Started reading broadcast variable 6 with 1 pieces (estimated total size 4.0 MiB)
+25/05/21 11:22:51 INFO MemoryStore: Block broadcast_6_piece0 stored as bytes in memory (estimated size 6.3 KiB, free 917.1 MiB)
+25/05/21 11:22:51 INFO TorrentBroadcast: Reading broadcast variable 6 took 8 ms
+25/05/21 11:22:51 INFO MemoryStore: Block broadcast_6 stored as values in memory (estimated size 10.9 KiB, free 917.1 MiB)
+25/05/21 11:22:51 INFO MapOutputTrackerWorker: Don't have map outputs for shuffle 0, fetching them
+25/05/21 11:22:51 INFO MapOutputTrackerWorker: Doing the fetch; tracker endpoint = NettyRpcEndpointRef(spark://MapOutputTracker@n1166:36395)
+25/05/21 11:22:51 INFO MapOutputTrackerWorker: Got the map output locations
+25/05/21 11:22:51 INFO ShuffleBlockFetcherIterator: Getting 16 (1872.0 B) non-empty blocks including 3 (351.0 B) local and 13 (1521.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+25/05/21 11:22:51 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 22 ms
+25/05/21 11:22:51 INFO TransportClientFactory: Successfully created connection to n1166/10.28.11.66:37727 after 22 ms (0 ms spent in bootstraps)
+25/05/21 11:22:51 INFO TransportClientFactory: Successfully created connection to n1166/10.28.11.66:43253 after 2 ms (0 ms spent in bootstraps)
+25/05/21 11:22:51 INFO PythonRunner: Times: total = 24, boot = -11516, init = 11540, finish = 0
+25/05/21 11:22:51 INFO Executor: Finished task 9.0 in stage 2.0 (TID 22). 2147 bytes result sent to driver
+25/05/21 11:22:52 INFO YarnCoarseGrainedExecutorBackend: Driver commanded a shutdown
+25/05/21 11:22:52 INFO MemoryStore: MemoryStore cleared
+25/05/21 11:22:52 INFO BlockManager: BlockManager stopped
+25/05/21 11:22:52 INFO ShutdownHookManager: Shutdown hook called
+25/05/21 11:22:52 INFO ShutdownHookManager: Deleting directory /tmp/hadoop-x_davsj/nm-local-dir/usercache/x_davsj/appcache/application_1747819120663_0001/spark-68eada5c-3308-4a7b-a2ee-930c8464b21c
+
+End of LogType:stderr
+***********************************************************************
+
+Container: container_1747819120663_0001_01_000004 on n1166_36773
+LogAggregationType: AGGREGATED
+================================================================
+LogType:stderr
+LogLastModifiedTime:ons maj 21 11:22:53 +0200 2025
+LogLength:12053
+LogContents:
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+25/05/21 11:19:24 INFO CoarseGrainedExecutorBackend: Started daemon with process name: 795098@n1166
+25/05/21 11:19:24 INFO SignalUtils: Registering signal handler for TERM
+25/05/21 11:19:24 INFO SignalUtils: Registering signal handler for HUP
+25/05/21 11:19:24 INFO SignalUtils: Registering signal handler for INT
+25/05/21 11:19:25 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+25/05/21 11:19:25 INFO SecurityManager: Changing view acls to: x_davsj
+25/05/21 11:19:25 INFO SecurityManager: Changing modify acls to: x_davsj
+25/05/21 11:19:25 INFO SecurityManager: Changing view acls groups to: 
+25/05/21 11:19:25 INFO SecurityManager: Changing modify acls groups to: 
+25/05/21 11:19:25 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: x_davsj; groups with view permissions: EMPTY; users with modify permissions: x_davsj; groups with modify permissions: EMPTY
+25/05/21 11:19:25 INFO TransportClientFactory: Successfully created connection to n1166/10.28.11.66:36395 after 60 ms (0 ms spent in bootstraps)
+25/05/21 11:19:25 INFO SecurityManager: Changing view acls to: x_davsj
+25/05/21 11:19:25 INFO SecurityManager: Changing modify acls to: x_davsj
+25/05/21 11:19:25 INFO SecurityManager: Changing view acls groups to: 
+25/05/21 11:19:25 INFO SecurityManager: Changing modify acls groups to: 
+25/05/21 11:19:25 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: x_davsj; groups with view permissions: EMPTY; users with modify permissions: x_davsj; groups with modify permissions: EMPTY
+25/05/21 11:19:25 INFO TransportClientFactory: Successfully created connection to n1166/10.28.11.66:36395 after 2 ms (0 ms spent in bootstraps)
+25/05/21 11:19:25 INFO DiskBlockManager: Created local directory at /tmp/hadoop-x_davsj/nm-local-dir/usercache/x_davsj/appcache/application_1747819120663_0001/blockmgr-82addc51-ae5f-4d3c-92bd-fae7016b66b0
+25/05/21 11:19:25 INFO MemoryStore: MemoryStore started with capacity 1048.8 MiB
+25/05/21 11:19:26 INFO YarnCoarseGrainedExecutorBackend: Connecting to driver: spark://CoarseGrainedScheduler@n1166:36395
+25/05/21 11:19:26 INFO ResourceUtils: ==============================================================
+25/05/21 11:19:26 INFO ResourceUtils: No custom resources configured for spark.executor.
+25/05/21 11:19:26 INFO ResourceUtils: ==============================================================
+25/05/21 11:19:26 INFO YarnCoarseGrainedExecutorBackend: Successfully registered with driver
+25/05/21 11:19:26 INFO Executor: Starting executor ID 9 on host n1166
+25/05/21 11:19:26 INFO Executor: OS info Linux, 5.14.0-503.40.1.el9_5.x86_64, amd64
+25/05/21 11:19:26 INFO Executor: Java version 11.0.18
+25/05/21 11:19:26 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 43253.
+25/05/21 11:19:26 INFO NettyBlockTransferService: Server created on n1166:43253
+25/05/21 11:19:26 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+25/05/21 11:19:26 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(9, n1166, 43253, None)
+25/05/21 11:19:26 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(9, n1166, 43253, None)
+25/05/21 11:19:26 INFO BlockManager: Initialized BlockManager: BlockManagerId(9, n1166, 43253, None)
+25/05/21 11:19:26 INFO Executor: Starting executor with user classpath (userClassPathFirst = false): 'file:/tmp/hadoop-x_davsj/nm-local-dir/usercache/x_davsj/appcache/application_1747819120663_0001/container_1747819120663_0001_01_000010/__app__.jar,file:/tmp/hadoop-x_davsj/nm-local-dir/usercache/x_davsj/appcache/application_1747819120663_0001/container_1747819120663_0001_01_000010/__app__.jar'
+25/05/21 11:19:26 INFO Executor: Created or updated repl class loader org.apache.spark.util.MutableURLClassLoader@56aba797 for default.
+25/05/21 11:19:28 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 6
+25/05/21 11:19:28 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 11
+25/05/21 11:19:28 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 16
+25/05/21 11:19:28 INFO Executor: Running task 14.0 in stage 1.0 (TID 16)
+25/05/21 11:19:28 INFO Executor: Running task 4.0 in stage 1.0 (TID 6)
+25/05/21 11:19:28 INFO Executor: Running task 9.0 in stage 1.0 (TID 11)
+25/05/21 11:19:28 INFO TorrentBroadcast: Started reading broadcast variable 5 with 1 pieces (estimated total size 4.0 MiB)
+25/05/21 11:19:28 INFO TransportClientFactory: Successfully created connection to n1166/10.28.11.66:45197 after 5 ms (0 ms spent in bootstraps)
+25/05/21 11:19:28 INFO MemoryStore: Block broadcast_5_piece0 stored as bytes in memory (estimated size 10.0 KiB, free 1048.8 MiB)
+25/05/21 11:19:28 INFO TorrentBroadcast: Reading broadcast variable 5 took 142 ms
+25/05/21 11:19:28 INFO MemoryStore: Block broadcast_5 stored as values in memory (estimated size 17.8 KiB, free 1048.8 MiB)
+25/05/21 11:19:29 INFO HadoopRDD: Input split: hdfs://n1166:9000/user/x_davsj/BDA/input/temperature-readings.csv:1879048192+134217728
+25/05/21 11:19:29 INFO HadoopRDD: Input split: hdfs://n1166:9000/user/x_davsj/BDA/input/temperature-readings.csv:536870912+134217728
+25/05/21 11:19:29 INFO HadoopRDD: Input split: hdfs://n1166:9000/user/x_davsj/BDA/input/temperature-readings.csv:1207959552+134217728
+25/05/21 11:19:29 INFO TorrentBroadcast: Started reading broadcast variable 0 with 1 pieces (estimated total size 4.0 MiB)
+25/05/21 11:19:29 INFO TransportClientFactory: Successfully created connection to n1166/10.28.11.66:34091 after 2 ms (0 ms spent in bootstraps)
+25/05/21 11:19:29 INFO MemoryStore: Block broadcast_0_piece0 stored as bytes in memory (estimated size 36.2 KiB, free 1048.7 MiB)
+25/05/21 11:19:29 INFO TorrentBroadcast: Reading broadcast variable 0 took 18 ms
+25/05/21 11:19:29 INFO MemoryStore: Block broadcast_0 stored as values in memory (estimated size 445.7 KiB, free 1048.3 MiB)
+25/05/21 11:21:14 INFO PythonRunner: Times: total = 105194, boot = 483, init = 50, finish = 104661
+25/05/21 11:21:14 INFO MemoryStore: Block rdd_2_4 stored as values in memory (estimated size 43.3 MiB, free 1005.0 MiB)
+25/05/21 11:21:14 INFO TorrentBroadcast: Started reading broadcast variable 4 with 1 pieces (estimated total size 4.0 MiB)
+25/05/21 11:21:14 INFO MemoryStore: Block broadcast_4_piece0 stored as bytes in memory (estimated size 293.0 B, free 1005.0 MiB)
+25/05/21 11:21:14 INFO TorrentBroadcast: Reading broadcast variable 4 took 9 ms
+25/05/21 11:21:14 INFO MemoryStore: Block broadcast_4 stored as values in memory (estimated size 264.0 B, free 1005.0 MiB)
+25/05/21 11:21:14 INFO TorrentBroadcast: Started reading broadcast variable 3 with 1 pieces (estimated total size 4.0 MiB)
+25/05/21 11:21:14 INFO MemoryStore: Block broadcast_3_piece0 stored as bytes in memory (estimated size 14.4 KiB, free 1005.0 MiB)
+25/05/21 11:21:14 INFO TorrentBroadcast: Reading broadcast variable 3 took 7 ms
+25/05/21 11:21:14 INFO MemoryStore: Block broadcast_3 stored as values in memory (estimated size 264.0 B, free 1005.0 MiB)
+25/05/21 11:21:18 INFO PythonRunner: Times: total = 108791, boot = 489, init = 44, finish = 108258
+25/05/21 11:21:18 INFO MemoryStore: Block rdd_2_14 stored as values in memory (estimated size 44.6 MiB, free 960.4 MiB)
+25/05/21 11:21:18 INFO PythonRunner: Times: total = 108847, boot = 486, init = 48, finish = 108313
+25/05/21 11:21:18 INFO MemoryStore: Block rdd_2_9 stored as values in memory (estimated size 44.0 MiB, free 916.3 MiB)
+25/05/21 11:22:42 INFO PythonRunner: Times: total = 87872, boot = -19, init = 60, finish = 87831
+25/05/21 11:22:42 INFO Executor: Finished task 4.0 in stage 1.0 (TID 6). 1669 bytes result sent to driver
+25/05/21 11:22:50 INFO PythonRunner: Times: total = 92220, boot = 1, init = 1, finish = 92218
+25/05/21 11:22:50 INFO Executor: Finished task 14.0 in stage 1.0 (TID 16). 1669 bytes result sent to driver
+25/05/21 11:22:50 INFO PythonRunner: Times: total = 92399, boot = -76, init = 78, finish = 92397
+25/05/21 11:22:51 INFO Executor: Finished task 9.0 in stage 1.0 (TID 11). 1626 bytes result sent to driver
+25/05/21 11:22:51 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 19
+25/05/21 11:22:51 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 24
+25/05/21 11:22:51 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 29
+25/05/21 11:22:51 INFO Executor: Running task 3.0 in stage 2.0 (TID 19)
+25/05/21 11:22:51 INFO Executor: Running task 4.0 in stage 2.0 (TID 29)
+25/05/21 11:22:51 INFO Executor: Running task 11.0 in stage 2.0 (TID 24)
+25/05/21 11:22:51 INFO MapOutputTrackerWorker: Updating epoch to 1 and clearing cache
+25/05/21 11:22:51 INFO TorrentBroadcast: Started reading broadcast variable 6 with 1 pieces (estimated total size 4.0 MiB)
+25/05/21 11:22:51 INFO MemoryStore: Block broadcast_6_piece0 stored as bytes in memory (estimated size 6.3 KiB, free 916.3 MiB)
+25/05/21 11:22:51 INFO TorrentBroadcast: Reading broadcast variable 6 took 8 ms
+25/05/21 11:22:51 INFO MemoryStore: Block broadcast_6 stored as values in memory (estimated size 10.9 KiB, free 916.3 MiB)
+25/05/21 11:22:51 INFO MapOutputTrackerWorker: Don't have map outputs for shuffle 0, fetching them
+25/05/21 11:22:51 INFO MapOutputTrackerWorker: Don't have map outputs for shuffle 0, fetching them
+25/05/21 11:22:51 INFO MapOutputTrackerWorker: Don't have map outputs for shuffle 0, fetching them
+25/05/21 11:22:51 INFO MapOutputTrackerWorker: Doing the fetch; tracker endpoint = NettyRpcEndpointRef(spark://MapOutputTracker@n1166:36395)
+25/05/21 11:22:51 INFO MapOutputTrackerWorker: Got the map output locations
+25/05/21 11:22:51 INFO ShuffleBlockFetcherIterator: Getting 0 (0.0 B) non-empty blocks including 0 (0.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+25/05/21 11:22:51 INFO ShuffleBlockFetcherIterator: Getting 16 (1872.0 B) non-empty blocks including 3 (351.0 B) local and 13 (1521.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+25/05/21 11:22:51 INFO ShuffleBlockFetcherIterator: Getting 16 (1872.0 B) non-empty blocks including 3 (351.0 B) local and 13 (1521.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+25/05/21 11:22:51 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 17 ms
+25/05/21 11:22:51 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 19 ms
+25/05/21 11:22:51 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 19 ms
+25/05/21 11:22:51 INFO PythonRunner: Times: total = 15, boot = -8428, init = 8443, finish = 0
+25/05/21 11:22:51 INFO Executor: Finished task 4.0 in stage 2.0 (TID 29). 2014 bytes result sent to driver
+25/05/21 11:22:51 INFO TransportClientFactory: Successfully created connection to n1166/10.28.11.66:38683 after 16 ms (0 ms spent in bootstraps)
+25/05/21 11:22:51 INFO TransportClientFactory: Successfully created connection to n1166/10.28.11.66:37727 after 13 ms (0 ms spent in bootstraps)
+25/05/21 11:22:51 INFO PythonRunner: Times: total = 23, boot = -555, init = 577, finish = 1
+25/05/21 11:22:51 INFO PythonRunner: Times: total = 25, boot = -241, init = 266, finish = 0
+25/05/21 11:22:51 INFO Executor: Finished task 11.0 in stage 2.0 (TID 24). 2104 bytes result sent to driver
+25/05/21 11:22:51 INFO Executor: Finished task 3.0 in stage 2.0 (TID 19). 2104 bytes result sent to driver
+25/05/21 11:22:52 INFO YarnCoarseGrainedExecutorBackend: Driver commanded a shutdown
+25/05/21 11:22:52 INFO MemoryStore: MemoryStore cleared
+25/05/21 11:22:52 INFO BlockManager: BlockManager stopped
+25/05/21 11:22:52 INFO ShutdownHookManager: Shutdown hook called
+25/05/21 11:22:52 INFO ShutdownHookManager: Deleting directory /tmp/hadoop-x_davsj/nm-local-dir/usercache/x_davsj/appcache/application_1747819120663_0001/spark-973efc50-27f7-415d-b48b-ab2aa6d89adc
+
+End of LogType:stderr
+***********************************************************************
+
+Container: container_1747819120663_0001_01_000010 on n1166_36773
+LogAggregationType: AGGREGATED
+================================================================
+LogType:stderr
+LogLastModifiedTime:ons maj 21 11:22:53 +0200 2025
+LogLength:12047
+LogContents:
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+25/05/21 11:19:24 INFO CoarseGrainedExecutorBackend: Started daemon with process name: 795106@n1166
+25/05/21 11:19:24 INFO SignalUtils: Registering signal handler for TERM
+25/05/21 11:19:24 INFO SignalUtils: Registering signal handler for HUP
+25/05/21 11:19:24 INFO SignalUtils: Registering signal handler for INT
+25/05/21 11:19:25 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+25/05/21 11:19:25 INFO SecurityManager: Changing view acls to: x_davsj
+25/05/21 11:19:25 INFO SecurityManager: Changing modify acls to: x_davsj
+25/05/21 11:19:25 INFO SecurityManager: Changing view acls groups to: 
+25/05/21 11:19:25 INFO SecurityManager: Changing modify acls groups to: 
+25/05/21 11:19:25 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: x_davsj; groups with view permissions: EMPTY; users with modify permissions: x_davsj; groups with modify permissions: EMPTY
+25/05/21 11:19:25 INFO TransportClientFactory: Successfully created connection to n1166/10.28.11.66:36395 after 61 ms (0 ms spent in bootstraps)
+25/05/21 11:19:25 INFO SecurityManager: Changing view acls to: x_davsj
+25/05/21 11:19:25 INFO SecurityManager: Changing modify acls to: x_davsj
+25/05/21 11:19:25 INFO SecurityManager: Changing view acls groups to: 
+25/05/21 11:19:25 INFO SecurityManager: Changing modify acls groups to: 
+25/05/21 11:19:25 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: x_davsj; groups with view permissions: EMPTY; users with modify permissions: x_davsj; groups with modify permissions: EMPTY
+25/05/21 11:19:25 INFO TransportClientFactory: Successfully created connection to n1166/10.28.11.66:36395 after 2 ms (0 ms spent in bootstraps)
+25/05/21 11:19:25 INFO DiskBlockManager: Created local directory at /tmp/hadoop-x_davsj/nm-local-dir/usercache/x_davsj/appcache/application_1747819120663_0001/blockmgr-b2a17129-11ee-40a7-bd4f-e0bdb0806140
+25/05/21 11:19:25 INFO MemoryStore: MemoryStore started with capacity 1048.8 MiB
+25/05/21 11:19:26 INFO YarnCoarseGrainedExecutorBackend: Connecting to driver: spark://CoarseGrainedScheduler@n1166:36395
+25/05/21 11:19:26 INFO ResourceUtils: ==============================================================
+25/05/21 11:19:26 INFO ResourceUtils: No custom resources configured for spark.executor.
+25/05/21 11:19:26 INFO ResourceUtils: ==============================================================
+25/05/21 11:19:26 INFO YarnCoarseGrainedExecutorBackend: Successfully registered with driver
+25/05/21 11:19:26 INFO Executor: Starting executor ID 7 on host n1166
+25/05/21 11:19:26 INFO Executor: OS info Linux, 5.14.0-503.40.1.el9_5.x86_64, amd64
+25/05/21 11:19:26 INFO Executor: Java version 11.0.18
+25/05/21 11:19:26 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 37727.
+25/05/21 11:19:26 INFO NettyBlockTransferService: Server created on n1166:37727
+25/05/21 11:19:26 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+25/05/21 11:19:26 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(7, n1166, 37727, None)
+25/05/21 11:19:26 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(7, n1166, 37727, None)
+25/05/21 11:19:26 INFO BlockManager: Initialized BlockManager: BlockManagerId(7, n1166, 37727, None)
+25/05/21 11:19:26 INFO Executor: Starting executor with user classpath (userClassPathFirst = false): 'file:/tmp/hadoop-x_davsj/nm-local-dir/usercache/x_davsj/appcache/application_1747819120663_0001/container_1747819120663_0001_01_000008/__app__.jar,file:/tmp/hadoop-x_davsj/nm-local-dir/usercache/x_davsj/appcache/application_1747819120663_0001/container_1747819120663_0001_01_000008/__app__.jar'
+25/05/21 11:19:26 INFO Executor: Created or updated repl class loader org.apache.spark.util.MutableURLClassLoader@85a8eec for default.
+25/05/21 11:19:28 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 3
+25/05/21 11:19:28 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 8
+25/05/21 11:19:28 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 13
+25/05/21 11:19:28 INFO Executor: Running task 6.0 in stage 1.0 (TID 8)
+25/05/21 11:19:28 INFO Executor: Running task 1.0 in stage 1.0 (TID 3)
+25/05/21 11:19:28 INFO Executor: Running task 11.0 in stage 1.0 (TID 13)
+25/05/21 11:19:28 INFO TorrentBroadcast: Started reading broadcast variable 5 with 1 pieces (estimated total size 4.0 MiB)
+25/05/21 11:19:28 INFO TransportClientFactory: Successfully created connection to n1166/10.28.11.66:34091 after 6 ms (0 ms spent in bootstraps)
+25/05/21 11:19:28 INFO MemoryStore: Block broadcast_5_piece0 stored as bytes in memory (estimated size 10.0 KiB, free 1048.8 MiB)
+25/05/21 11:19:28 INFO TorrentBroadcast: Reading broadcast variable 5 took 144 ms
+25/05/21 11:19:28 INFO MemoryStore: Block broadcast_5 stored as values in memory (estimated size 17.8 KiB, free 1048.8 MiB)
+25/05/21 11:19:29 INFO HadoopRDD: Input split: hdfs://n1166:9000/user/x_davsj/BDA/input/temperature-readings.csv:805306368+134217728
+25/05/21 11:19:29 INFO HadoopRDD: Input split: hdfs://n1166:9000/user/x_davsj/BDA/input/temperature-readings.csv:1476395008+134217728
+25/05/21 11:19:29 INFO HadoopRDD: Input split: hdfs://n1166:9000/user/x_davsj/BDA/input/temperature-readings.csv:134217728+134217728
+25/05/21 11:19:29 INFO TorrentBroadcast: Started reading broadcast variable 0 with 1 pieces (estimated total size 4.0 MiB)
+25/05/21 11:19:29 INFO TransportClientFactory: Successfully created connection to n1166/10.28.11.66:45197 after 2 ms (0 ms spent in bootstraps)
+25/05/21 11:19:29 INFO MemoryStore: Block broadcast_0_piece0 stored as bytes in memory (estimated size 36.2 KiB, free 1048.7 MiB)
+25/05/21 11:19:29 INFO TorrentBroadcast: Reading broadcast variable 0 took 16 ms
+25/05/21 11:19:29 INFO MemoryStore: Block broadcast_0 stored as values in memory (estimated size 445.7 KiB, free 1048.3 MiB)
+25/05/21 11:21:14 INFO PythonRunner: Times: total = 104338, boot = 493, init = 58, finish = 103787
+25/05/21 11:21:14 INFO MemoryStore: Block rdd_2_1 stored as values in memory (estimated size 43.2 MiB, free 1005.1 MiB)
+25/05/21 11:21:14 INFO TorrentBroadcast: Started reading broadcast variable 4 with 1 pieces (estimated total size 4.0 MiB)
+25/05/21 11:21:14 INFO PythonRunner: Times: total = 104370, boot = 490, init = 61, finish = 103819
+25/05/21 11:21:14 INFO MemoryStore: Block rdd_2_6 stored as values in memory (estimated size 42.9 MiB, free 962.1 MiB)
+25/05/21 11:21:14 INFO MemoryStore: Block broadcast_4_piece0 stored as bytes in memory (estimated size 293.0 B, free 962.1 MiB)
+25/05/21 11:21:14 INFO TorrentBroadcast: Reading broadcast variable 4 took 9 ms
+25/05/21 11:21:14 INFO MemoryStore: Block broadcast_4 stored as values in memory (estimated size 264.0 B, free 962.1 MiB)
+25/05/21 11:21:14 INFO TorrentBroadcast: Started reading broadcast variable 3 with 1 pieces (estimated total size 4.0 MiB)
+25/05/21 11:21:14 INFO MemoryStore: Block broadcast_3_piece0 stored as bytes in memory (estimated size 14.4 KiB, free 962.1 MiB)
+25/05/21 11:21:14 INFO TorrentBroadcast: Reading broadcast variable 3 took 8 ms
+25/05/21 11:21:14 INFO MemoryStore: Block broadcast_3 stored as values in memory (estimated size 264.0 B, free 962.1 MiB)
+25/05/21 11:21:15 INFO PythonRunner: Times: total = 106138, boot = 487, init = 64, finish = 105587
+25/05/21 11:21:15 INFO MemoryStore: Block rdd_2_11 stored as values in memory (estimated size 44.4 MiB, free 917.7 MiB)
+25/05/21 11:22:43 INFO PythonRunner: Times: total = 89499, boot = 2, init = 43, finish = 89454
+25/05/21 11:22:43 INFO Executor: Finished task 6.0 in stage 1.0 (TID 8). 1669 bytes result sent to driver
+25/05/21 11:22:43 INFO PythonRunner: Times: total = 89748, boot = -20, init = 74, finish = 89694
+25/05/21 11:22:43 INFO Executor: Finished task 1.0 in stage 1.0 (TID 3). 1626 bytes result sent to driver
+25/05/21 11:22:45 INFO PythonRunner: Times: total = 89725, boot = 6, init = 1, finish = 89718
+25/05/21 11:22:45 INFO Executor: Finished task 11.0 in stage 1.0 (TID 13). 1626 bytes result sent to driver
+25/05/21 11:22:51 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 18
+25/05/21 11:22:51 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 23
+25/05/21 11:22:51 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 27
+25/05/21 11:22:51 INFO Executor: Running task 2.0 in stage 2.0 (TID 18)
+25/05/21 11:22:51 INFO Executor: Running task 10.0 in stage 2.0 (TID 23)
+25/05/21 11:22:51 INFO Executor: Running task 0.0 in stage 2.0 (TID 27)
+25/05/21 11:22:51 INFO MapOutputTrackerWorker: Updating epoch to 1 and clearing cache
+25/05/21 11:22:51 INFO TorrentBroadcast: Started reading broadcast variable 6 with 1 pieces (estimated total size 4.0 MiB)
+25/05/21 11:22:51 INFO MemoryStore: Block broadcast_6_piece0 stored as bytes in memory (estimated size 6.3 KiB, free 917.7 MiB)
+25/05/21 11:22:51 INFO TorrentBroadcast: Reading broadcast variable 6 took 10 ms
+25/05/21 11:22:51 INFO MemoryStore: Block broadcast_6 stored as values in memory (estimated size 10.9 KiB, free 917.7 MiB)
+25/05/21 11:22:51 INFO MapOutputTrackerWorker: Don't have map outputs for shuffle 0, fetching them
+25/05/21 11:22:51 INFO MapOutputTrackerWorker: Don't have map outputs for shuffle 0, fetching them
+25/05/21 11:22:51 INFO MapOutputTrackerWorker: Don't have map outputs for shuffle 0, fetching them
+25/05/21 11:22:51 INFO MapOutputTrackerWorker: Doing the fetch; tracker endpoint = NettyRpcEndpointRef(spark://MapOutputTracker@n1166:36395)
+25/05/21 11:22:51 INFO MapOutputTrackerWorker: Got the map output locations
+25/05/21 11:22:51 INFO ShuffleBlockFetcherIterator: Getting 0 (0.0 B) non-empty blocks including 0 (0.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+25/05/21 11:22:51 INFO ShuffleBlockFetcherIterator: Getting 16 (1872.0 B) non-empty blocks including 3 (351.0 B) local and 13 (1521.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+25/05/21 11:22:51 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 15 ms
+25/05/21 11:22:51 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 15 ms
+25/05/21 11:22:51 INFO ShuffleBlockFetcherIterator: Getting 16 (1872.0 B) non-empty blocks including 3 (351.0 B) local and 13 (1521.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+25/05/21 11:22:51 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 20 ms
+25/05/21 11:22:51 INFO PythonRunner: Times: total = 11, boot = -7602, init = 7613, finish = 0
+25/05/21 11:22:51 INFO Executor: Finished task 0.0 in stage 2.0 (TID 27). 2057 bytes result sent to driver
+25/05/21 11:22:51 INFO TransportClientFactory: Successfully created connection to n1166/10.28.11.66:38683 after 13 ms (0 ms spent in bootstraps)
+25/05/21 11:22:51 INFO TransportClientFactory: Successfully created connection to n1166/10.28.11.66:43253 after 15 ms (0 ms spent in bootstraps)
+25/05/21 11:22:51 INFO PythonRunner: Times: total = 25, boot = -7410, init = 7435, finish = 0
+25/05/21 11:22:51 INFO Executor: Finished task 2.0 in stage 2.0 (TID 18). 2104 bytes result sent to driver
+25/05/21 11:22:51 INFO PythonRunner: Times: total = 25, boot = -5659, init = 5684, finish = 0
+25/05/21 11:22:51 INFO Executor: Finished task 10.0 in stage 2.0 (TID 23). 2104 bytes result sent to driver
+25/05/21 11:22:52 INFO YarnCoarseGrainedExecutorBackend: Driver commanded a shutdown
+25/05/21 11:22:52 INFO MemoryStore: MemoryStore cleared
+25/05/21 11:22:52 INFO BlockManager: BlockManager stopped
+25/05/21 11:22:52 INFO ShutdownHookManager: Shutdown hook called
+25/05/21 11:22:52 INFO ShutdownHookManager: Deleting directory /tmp/hadoop-x_davsj/nm-local-dir/usercache/x_davsj/appcache/application_1747819120663_0001/spark-75a4fb0f-7508-4b0c-882c-b64f5a080b8b
+
+End of LogType:stderr
+***********************************************************************
+
+Container: container_1747819120663_0001_01_000008 on n1166_36773
+LogAggregationType: AGGREGATED
+================================================================
+LogType:stderr
+LogLastModifiedTime:ons maj 21 11:22:53 +0200 2025
+LogLength:4357
+LogContents:
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+25/05/21 11:19:21 INFO CoarseGrainedExecutorBackend: Started daemon with process name: 517973@n1171
+25/05/21 11:19:21 INFO SignalUtils: Registering signal handler for TERM
+25/05/21 11:19:21 INFO SignalUtils: Registering signal handler for HUP
+25/05/21 11:19:21 INFO SignalUtils: Registering signal handler for INT
+25/05/21 11:19:22 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+25/05/21 11:19:22 INFO SecurityManager: Changing view acls to: x_davsj
+25/05/21 11:19:22 INFO SecurityManager: Changing modify acls to: x_davsj
+25/05/21 11:19:22 INFO SecurityManager: Changing view acls groups to: 
+25/05/21 11:19:22 INFO SecurityManager: Changing modify acls groups to: 
+25/05/21 11:19:22 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: x_davsj; groups with view permissions: EMPTY; users with modify permissions: x_davsj; groups with modify permissions: EMPTY
+25/05/21 11:19:22 INFO TransportClientFactory: Successfully created connection to n1166/10.28.11.66:36395 after 61 ms (0 ms spent in bootstraps)
+25/05/21 11:19:22 INFO SecurityManager: Changing view acls to: x_davsj
+25/05/21 11:19:22 INFO SecurityManager: Changing modify acls to: x_davsj
+25/05/21 11:19:22 INFO SecurityManager: Changing view acls groups to: 
+25/05/21 11:19:22 INFO SecurityManager: Changing modify acls groups to: 
+25/05/21 11:19:22 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: x_davsj; groups with view permissions: EMPTY; users with modify permissions: x_davsj; groups with modify permissions: EMPTY
+25/05/21 11:19:22 INFO TransportClientFactory: Successfully created connection to n1166/10.28.11.66:36395 after 2 ms (0 ms spent in bootstraps)
+25/05/21 11:19:22 INFO DiskBlockManager: Created local directory at /tmp/hadoop-x_davsj/nm-local-dir/usercache/x_davsj/appcache/application_1747819120663_0001/blockmgr-a6ea6f54-abf2-45db-89e4-9687b7f317f9
+25/05/21 11:19:22 INFO MemoryStore: MemoryStore started with capacity 1048.8 MiB
+25/05/21 11:19:23 INFO YarnCoarseGrainedExecutorBackend: Connecting to driver: spark://CoarseGrainedScheduler@n1166:36395
+25/05/21 11:19:23 INFO ResourceUtils: ==============================================================
+25/05/21 11:19:23 INFO ResourceUtils: No custom resources configured for spark.executor.
+25/05/21 11:19:23 INFO ResourceUtils: ==============================================================
+25/05/21 11:19:23 INFO YarnCoarseGrainedExecutorBackend: Successfully registered with driver
+25/05/21 11:19:23 INFO Executor: Starting executor ID 1 on host n1171
+25/05/21 11:19:23 INFO Executor: OS info Linux, 5.14.0-503.40.1.el9_5.x86_64, amd64
+25/05/21 11:19:23 INFO Executor: Java version 11.0.18
+25/05/21 11:19:23 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 37609.
+25/05/21 11:19:23 INFO NettyBlockTransferService: Server created on n1171:37609
+25/05/21 11:19:23 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+25/05/21 11:19:23 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(1, n1171, 37609, None)
+25/05/21 11:19:23 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(1, n1171, 37609, None)
+25/05/21 11:19:23 INFO BlockManager: Initialized BlockManager: BlockManagerId(1, n1171, 37609, None)
+25/05/21 11:19:23 INFO Executor: Starting executor with user classpath (userClassPathFirst = false): 'file:/tmp/hadoop-x_davsj/nm-local-dir/usercache/x_davsj/appcache/application_1747819120663_0001/container_1747819120663_0001_01_000002/__app__.jar,file:/tmp/hadoop-x_davsj/nm-local-dir/usercache/x_davsj/appcache/application_1747819120663_0001/container_1747819120663_0001_01_000002/__app__.jar'
+25/05/21 11:19:23 INFO Executor: Created or updated repl class loader org.apache.spark.util.MutableURLClassLoader@534a798a for default.
+25/05/21 11:22:52 INFO YarnCoarseGrainedExecutorBackend: Driver commanded a shutdown
+25/05/21 11:22:52 INFO MemoryStore: MemoryStore cleared
+25/05/21 11:22:52 INFO BlockManager: BlockManager stopped
+25/05/21 11:22:52 INFO ShutdownHookManager: Shutdown hook called
+
+End of LogType:stderr
+***********************************************************************
+
+Container: container_1747819120663_0001_01_000002 on n1171_42453
+LogAggregationType: AGGREGATED
+================================================================
+LogType:stderr
+LogLastModifiedTime:ons maj 21 11:22:53 +0200 2025
+LogLength:5993
+LogContents:
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+25/05/21 11:19:21 INFO CoarseGrainedExecutorBackend: Started daemon with process name: 518026@n1171
+25/05/21 11:19:21 INFO SignalUtils: Registering signal handler for TERM
+25/05/21 11:19:21 INFO SignalUtils: Registering signal handler for HUP
+25/05/21 11:19:21 INFO SignalUtils: Registering signal handler for INT
+25/05/21 11:19:22 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+25/05/21 11:19:22 INFO SecurityManager: Changing view acls to: x_davsj
+25/05/21 11:19:22 INFO SecurityManager: Changing modify acls to: x_davsj
+25/05/21 11:19:22 INFO SecurityManager: Changing view acls groups to: 
+25/05/21 11:19:22 INFO SecurityManager: Changing modify acls groups to: 
+25/05/21 11:19:22 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: x_davsj; groups with view permissions: EMPTY; users with modify permissions: x_davsj; groups with modify permissions: EMPTY
+25/05/21 11:19:22 INFO TransportClientFactory: Successfully created connection to n1166/10.28.11.66:36395 after 67 ms (0 ms spent in bootstraps)
+25/05/21 11:19:22 INFO SecurityManager: Changing view acls to: x_davsj
+25/05/21 11:19:22 INFO SecurityManager: Changing modify acls to: x_davsj
+25/05/21 11:19:22 INFO SecurityManager: Changing view acls groups to: 
+25/05/21 11:19:22 INFO SecurityManager: Changing modify acls groups to: 
+25/05/21 11:19:22 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: x_davsj; groups with view permissions: EMPTY; users with modify permissions: x_davsj; groups with modify permissions: EMPTY
+25/05/21 11:19:22 INFO TransportClientFactory: Successfully created connection to n1166/10.28.11.66:36395 after 2 ms (0 ms spent in bootstraps)
+25/05/21 11:19:22 INFO DiskBlockManager: Created local directory at /tmp/hadoop-x_davsj/nm-local-dir/usercache/x_davsj/appcache/application_1747819120663_0001/blockmgr-90a56a1e-54e1-4f64-87fb-3aea5d6fc534
+25/05/21 11:19:22 INFO MemoryStore: MemoryStore started with capacity 1048.8 MiB
+25/05/21 11:19:23 INFO YarnCoarseGrainedExecutorBackend: Connecting to driver: spark://CoarseGrainedScheduler@n1166:36395
+25/05/21 11:19:23 INFO ResourceUtils: ==============================================================
+25/05/21 11:19:23 INFO ResourceUtils: No custom resources configured for spark.executor.
+25/05/21 11:19:23 INFO ResourceUtils: ==============================================================
+25/05/21 11:19:23 INFO YarnCoarseGrainedExecutorBackend: Successfully registered with driver
+25/05/21 11:19:23 INFO Executor: Starting executor ID 6 on host n1171
+25/05/21 11:19:23 INFO Executor: OS info Linux, 5.14.0-503.40.1.el9_5.x86_64, amd64
+25/05/21 11:19:23 INFO Executor: Java version 11.0.18
+25/05/21 11:19:23 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 33849.
+25/05/21 11:19:23 INFO NettyBlockTransferService: Server created on n1171:33849
+25/05/21 11:19:23 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+25/05/21 11:19:23 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(6, n1171, 33849, None)
+25/05/21 11:19:23 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(6, n1171, 33849, None)
+25/05/21 11:19:23 INFO BlockManager: Initialized BlockManager: BlockManagerId(6, n1171, 33849, None)
+25/05/21 11:19:23 INFO Executor: Starting executor with user classpath (userClassPathFirst = false): 'file:/tmp/hadoop-x_davsj/nm-local-dir/usercache/x_davsj/appcache/application_1747819120663_0001/container_1747819120663_0001_01_000007/__app__.jar,file:/tmp/hadoop-x_davsj/nm-local-dir/usercache/x_davsj/appcache/application_1747819120663_0001/container_1747819120663_0001_01_000007/__app__.jar'
+25/05/21 11:19:23 INFO Executor: Created or updated repl class loader org.apache.spark.util.MutableURLClassLoader@7b70ec39 for default.
+25/05/21 11:22:51 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 32
+25/05/21 11:22:51 INFO Executor: Running task 12.0 in stage 2.0 (TID 32)
+25/05/21 11:22:51 INFO MapOutputTrackerWorker: Updating epoch to 1 and clearing cache
+25/05/21 11:22:51 INFO TorrentBroadcast: Started reading broadcast variable 6 with 1 pieces (estimated total size 4.0 MiB)
+25/05/21 11:22:51 INFO TransportClientFactory: Successfully created connection to n1166/10.28.11.66:42113 after 2 ms (0 ms spent in bootstraps)
+25/05/21 11:22:51 INFO MemoryStore: Block broadcast_6_piece0 stored as bytes in memory (estimated size 6.3 KiB, free 1048.8 MiB)
+25/05/21 11:22:51 INFO TorrentBroadcast: Reading broadcast variable 6 took 73 ms
+25/05/21 11:22:51 INFO MemoryStore: Block broadcast_6 stored as values in memory (estimated size 10.9 KiB, free 1048.8 MiB)
+25/05/21 11:22:51 INFO MapOutputTrackerWorker: Don't have map outputs for shuffle 0, fetching them
+25/05/21 11:22:51 INFO MapOutputTrackerWorker: Doing the fetch; tracker endpoint = NettyRpcEndpointRef(spark://MapOutputTracker@n1166:36395)
+25/05/21 11:22:51 INFO MapOutputTrackerWorker: Got the map output locations
+25/05/21 11:22:51 INFO ShuffleBlockFetcherIterator: Getting 0 (0.0 B) non-empty blocks including 0 (0.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+25/05/21 11:22:51 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 9 ms
+25/05/21 11:22:52 INFO PythonRunner: Times: total = 482, boot = 433, init = 49, finish = 0
+25/05/21 11:22:52 INFO Executor: Finished task 12.0 in stage 2.0 (TID 32). 2057 bytes result sent to driver
+25/05/21 11:22:52 INFO YarnCoarseGrainedExecutorBackend: Driver commanded a shutdown
+25/05/21 11:22:52 INFO MemoryStore: MemoryStore cleared
+25/05/21 11:22:52 INFO BlockManager: BlockManager stopped
+25/05/21 11:22:52 INFO ShutdownHookManager: Shutdown hook called
+
+End of LogType:stderr
+***********************************************************************
+
+Container: container_1747819120663_0001_01_000007 on n1171_42453
+LogAggregationType: AGGREGATED
+================================================================
+LogType:stderr
+LogLastModifiedTime:ons maj 21 11:22:53 +0200 2025
+LogLength:5992
+LogContents:
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+25/05/21 11:19:21 INFO CoarseGrainedExecutorBackend: Started daemon with process name: 517974@n1171
+25/05/21 11:19:21 INFO SignalUtils: Registering signal handler for TERM
+25/05/21 11:19:21 INFO SignalUtils: Registering signal handler for HUP
+25/05/21 11:19:21 INFO SignalUtils: Registering signal handler for INT
+25/05/21 11:19:22 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+25/05/21 11:19:22 INFO SecurityManager: Changing view acls to: x_davsj
+25/05/21 11:19:22 INFO SecurityManager: Changing modify acls to: x_davsj
+25/05/21 11:19:22 INFO SecurityManager: Changing view acls groups to: 
+25/05/21 11:19:22 INFO SecurityManager: Changing modify acls groups to: 
+25/05/21 11:19:22 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: x_davsj; groups with view permissions: EMPTY; users with modify permissions: x_davsj; groups with modify permissions: EMPTY
+25/05/21 11:19:22 INFO TransportClientFactory: Successfully created connection to n1166/10.28.11.66:36395 after 62 ms (0 ms spent in bootstraps)
+25/05/21 11:19:22 INFO SecurityManager: Changing view acls to: x_davsj
+25/05/21 11:19:22 INFO SecurityManager: Changing modify acls to: x_davsj
+25/05/21 11:19:22 INFO SecurityManager: Changing view acls groups to: 
+25/05/21 11:19:22 INFO SecurityManager: Changing modify acls groups to: 
+25/05/21 11:19:22 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: x_davsj; groups with view permissions: EMPTY; users with modify permissions: x_davsj; groups with modify permissions: EMPTY
+25/05/21 11:19:22 INFO TransportClientFactory: Successfully created connection to n1166/10.28.11.66:36395 after 2 ms (0 ms spent in bootstraps)
+25/05/21 11:19:22 INFO DiskBlockManager: Created local directory at /tmp/hadoop-x_davsj/nm-local-dir/usercache/x_davsj/appcache/application_1747819120663_0001/blockmgr-36a0caad-0f18-44c0-a7d5-05902531f14f
+25/05/21 11:19:22 INFO MemoryStore: MemoryStore started with capacity 1048.8 MiB
+25/05/21 11:19:22 INFO YarnCoarseGrainedExecutorBackend: Connecting to driver: spark://CoarseGrainedScheduler@n1166:36395
+25/05/21 11:19:23 INFO ResourceUtils: ==============================================================
+25/05/21 11:19:23 INFO ResourceUtils: No custom resources configured for spark.executor.
+25/05/21 11:19:23 INFO ResourceUtils: ==============================================================
+25/05/21 11:19:23 INFO YarnCoarseGrainedExecutorBackend: Successfully registered with driver
+25/05/21 11:19:23 INFO Executor: Starting executor ID 4 on host n1171
+25/05/21 11:19:23 INFO Executor: OS info Linux, 5.14.0-503.40.1.el9_5.x86_64, amd64
+25/05/21 11:19:23 INFO Executor: Java version 11.0.18
+25/05/21 11:19:23 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 33475.
+25/05/21 11:19:23 INFO NettyBlockTransferService: Server created on n1171:33475
+25/05/21 11:19:23 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+25/05/21 11:19:23 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(4, n1171, 33475, None)
+25/05/21 11:19:23 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(4, n1171, 33475, None)
+25/05/21 11:19:23 INFO BlockManager: Initialized BlockManager: BlockManagerId(4, n1171, 33475, None)
+25/05/21 11:19:23 INFO Executor: Starting executor with user classpath (userClassPathFirst = false): 'file:/tmp/hadoop-x_davsj/nm-local-dir/usercache/x_davsj/appcache/application_1747819120663_0001/container_1747819120663_0001_01_000005/__app__.jar,file:/tmp/hadoop-x_davsj/nm-local-dir/usercache/x_davsj/appcache/application_1747819120663_0001/container_1747819120663_0001_01_000005/__app__.jar'
+25/05/21 11:19:23 INFO Executor: Created or updated repl class loader org.apache.spark.util.MutableURLClassLoader@59acde4e for default.
+25/05/21 11:22:51 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 28
+25/05/21 11:22:51 INFO Executor: Running task 1.0 in stage 2.0 (TID 28)
+25/05/21 11:22:51 INFO MapOutputTrackerWorker: Updating epoch to 1 and clearing cache
+25/05/21 11:22:51 INFO TorrentBroadcast: Started reading broadcast variable 6 with 1 pieces (estimated total size 4.0 MiB)
+25/05/21 11:22:51 INFO TransportClientFactory: Successfully created connection to n1166/10.28.11.66:43253 after 2 ms (0 ms spent in bootstraps)
+25/05/21 11:22:51 INFO MemoryStore: Block broadcast_6_piece0 stored as bytes in memory (estimated size 6.3 KiB, free 1048.8 MiB)
+25/05/21 11:22:51 INFO TorrentBroadcast: Reading broadcast variable 6 took 83 ms
+25/05/21 11:22:51 INFO MemoryStore: Block broadcast_6 stored as values in memory (estimated size 10.9 KiB, free 1048.8 MiB)
+25/05/21 11:22:51 INFO MapOutputTrackerWorker: Don't have map outputs for shuffle 0, fetching them
+25/05/21 11:22:51 INFO MapOutputTrackerWorker: Doing the fetch; tracker endpoint = NettyRpcEndpointRef(spark://MapOutputTracker@n1166:36395)
+25/05/21 11:22:51 INFO MapOutputTrackerWorker: Got the map output locations
+25/05/21 11:22:51 INFO ShuffleBlockFetcherIterator: Getting 0 (0.0 B) non-empty blocks including 0 (0.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+25/05/21 11:22:51 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 10 ms
+25/05/21 11:22:52 INFO PythonRunner: Times: total = 490, boot = 439, init = 51, finish = 0
+25/05/21 11:22:52 INFO Executor: Finished task 1.0 in stage 2.0 (TID 28). 2057 bytes result sent to driver
+25/05/21 11:22:52 INFO YarnCoarseGrainedExecutorBackend: Driver commanded a shutdown
+25/05/21 11:22:52 INFO MemoryStore: MemoryStore cleared
+25/05/21 11:22:52 INFO BlockManager: BlockManager stopped
+25/05/21 11:22:52 INFO ShutdownHookManager: Shutdown hook called
+
+End of LogType:stderr
+***********************************************************************
+
+Container: container_1747819120663_0001_01_000005 on n1171_42453
+LogAggregationType: AGGREGATED
+================================================================
+LogType:stderr
+LogLastModifiedTime:ons maj 21 11:22:53 +0200 2025
+LogLength:5993
+LogContents:
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+25/05/21 11:19:24 INFO CoarseGrainedExecutorBackend: Started daemon with process name: 518249@n1171
+25/05/21 11:19:24 INFO SignalUtils: Registering signal handler for TERM
+25/05/21 11:19:24 INFO SignalUtils: Registering signal handler for HUP
+25/05/21 11:19:24 INFO SignalUtils: Registering signal handler for INT
+25/05/21 11:19:25 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+25/05/21 11:19:25 INFO SecurityManager: Changing view acls to: x_davsj
+25/05/21 11:19:25 INFO SecurityManager: Changing modify acls to: x_davsj
+25/05/21 11:19:25 INFO SecurityManager: Changing view acls groups to: 
+25/05/21 11:19:25 INFO SecurityManager: Changing modify acls groups to: 
+25/05/21 11:19:25 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: x_davsj; groups with view permissions: EMPTY; users with modify permissions: x_davsj; groups with modify permissions: EMPTY
+25/05/21 11:19:25 INFO TransportClientFactory: Successfully created connection to n1166/10.28.11.66:36395 after 55 ms (0 ms spent in bootstraps)
+25/05/21 11:19:25 INFO SecurityManager: Changing view acls to: x_davsj
+25/05/21 11:19:25 INFO SecurityManager: Changing modify acls to: x_davsj
+25/05/21 11:19:25 INFO SecurityManager: Changing view acls groups to: 
+25/05/21 11:19:25 INFO SecurityManager: Changing modify acls groups to: 
+25/05/21 11:19:25 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: x_davsj; groups with view permissions: EMPTY; users with modify permissions: x_davsj; groups with modify permissions: EMPTY
+25/05/21 11:19:25 INFO TransportClientFactory: Successfully created connection to n1166/10.28.11.66:36395 after 2 ms (0 ms spent in bootstraps)
+25/05/21 11:19:25 INFO DiskBlockManager: Created local directory at /tmp/hadoop-x_davsj/nm-local-dir/usercache/x_davsj/appcache/application_1747819120663_0001/blockmgr-a60c4129-67ea-4f70-a2fb-1b51346d4eb5
+25/05/21 11:19:25 INFO MemoryStore: MemoryStore started with capacity 1048.8 MiB
+25/05/21 11:19:25 INFO YarnCoarseGrainedExecutorBackend: Connecting to driver: spark://CoarseGrainedScheduler@n1166:36395
+25/05/21 11:19:25 INFO ResourceUtils: ==============================================================
+25/05/21 11:19:25 INFO ResourceUtils: No custom resources configured for spark.executor.
+25/05/21 11:19:25 INFO ResourceUtils: ==============================================================
+25/05/21 11:19:25 INFO YarnCoarseGrainedExecutorBackend: Successfully registered with driver
+25/05/21 11:19:25 INFO Executor: Starting executor ID 8 on host n1171
+25/05/21 11:19:25 INFO Executor: OS info Linux, 5.14.0-503.40.1.el9_5.x86_64, amd64
+25/05/21 11:19:25 INFO Executor: Java version 11.0.18
+25/05/21 11:19:26 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 38713.
+25/05/21 11:19:26 INFO NettyBlockTransferService: Server created on n1171:38713
+25/05/21 11:19:26 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+25/05/21 11:19:26 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(8, n1171, 38713, None)
+25/05/21 11:19:26 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(8, n1171, 38713, None)
+25/05/21 11:19:26 INFO BlockManager: Initialized BlockManager: BlockManagerId(8, n1171, 38713, None)
+25/05/21 11:19:26 INFO Executor: Starting executor with user classpath (userClassPathFirst = false): 'file:/tmp/hadoop-x_davsj/nm-local-dir/usercache/x_davsj/appcache/application_1747819120663_0001/container_1747819120663_0001_01_000009/__app__.jar,file:/tmp/hadoop-x_davsj/nm-local-dir/usercache/x_davsj/appcache/application_1747819120663_0001/container_1747819120663_0001_01_000009/__app__.jar'
+25/05/21 11:19:26 INFO Executor: Created or updated repl class loader org.apache.spark.util.MutableURLClassLoader@58df3801 for default.
+25/05/21 11:22:51 INFO YarnCoarseGrainedExecutorBackend: Got assigned task 33
+25/05/21 11:22:51 INFO Executor: Running task 15.0 in stage 2.0 (TID 33)
+25/05/21 11:22:51 INFO MapOutputTrackerWorker: Updating epoch to 1 and clearing cache
+25/05/21 11:22:51 INFO TorrentBroadcast: Started reading broadcast variable 6 with 1 pieces (estimated total size 4.0 MiB)
+25/05/21 11:22:51 INFO TransportClientFactory: Successfully created connection to n1166/10.28.11.66:43253 after 2 ms (0 ms spent in bootstraps)
+25/05/21 11:22:51 INFO MemoryStore: Block broadcast_6_piece0 stored as bytes in memory (estimated size 6.3 KiB, free 1048.8 MiB)
+25/05/21 11:22:51 INFO TorrentBroadcast: Reading broadcast variable 6 took 79 ms
+25/05/21 11:22:51 INFO MemoryStore: Block broadcast_6 stored as values in memory (estimated size 10.9 KiB, free 1048.8 MiB)
+25/05/21 11:22:51 INFO MapOutputTrackerWorker: Don't have map outputs for shuffle 0, fetching them
+25/05/21 11:22:51 INFO MapOutputTrackerWorker: Doing the fetch; tracker endpoint = NettyRpcEndpointRef(spark://MapOutputTracker@n1166:36395)
+25/05/21 11:22:51 INFO MapOutputTrackerWorker: Got the map output locations
+25/05/21 11:22:51 INFO ShuffleBlockFetcherIterator: Getting 0 (0.0 B) non-empty blocks including 0 (0.0 B) local and 0 (0.0 B) host-local and 0 (0.0 B) push-merged-local and 0 (0.0 B) remote blocks
+25/05/21 11:22:51 INFO ShuffleBlockFetcherIterator: Started 0 remote fetches in 9 ms
+25/05/21 11:22:52 INFO PythonRunner: Times: total = 498, boot = 449, init = 48, finish = 1
+25/05/21 11:22:52 INFO Executor: Finished task 15.0 in stage 2.0 (TID 33). 2057 bytes result sent to driver
+25/05/21 11:22:52 INFO YarnCoarseGrainedExecutorBackend: Driver commanded a shutdown
+25/05/21 11:22:52 INFO MemoryStore: MemoryStore cleared
+25/05/21 11:22:52 INFO BlockManager: BlockManager stopped
+25/05/21 11:22:52 INFO ShutdownHookManager: Shutdown hook called
+
+End of LogType:stderr
+***********************************************************************
+
+Container: container_1747819120663_0001_01_000009 on n1171_42453
+LogAggregationType: AGGREGATED
+================================================================
+=========================================================================
+=                              result                                   =
+=========================================================================
+LogType:stdout
+LogLastModifiedTime:ons maj 21 11:22:53 +0200 2025
+LogLength:0
+LogContents:
+
+End of LogType:stdout
+***********************************************************************
+
+Container: container_1747819120663_0001_01_000001 on n1166_36773
+LogAggregationType: AGGREGATED
+================================================================
+LogType:stdout
+LogLastModifiedTime:ons maj 21 11:22:53 +0200 2025
+LogLength:519
+LogContents:
+Time: 00:00:00, Temperature: 6.140000296104541
+Time: 04:00:00, Temperature: 5.92278582005228
+Time: 06:00:00, Temperature: 6.020630601821391
+Time: 08:00:00, Temperature: 6.433620022502646
+Time: 10:00:00, Temperature: 6.900537181014478
+Time: 12:00:00, Temperature: 7.138637437167481
+Time: 14:00:00, Temperature: 7.149881448156438
+Time: 16:00:00, Temperature: 6.9308748813239065
+Time: 18:00:00, Temperature: 6.6424288303993775
+Time: 20:00:00, Temperature: 6.4604656819313835
+Time: 22:00:00, Temperature: 6.306674699656873
+
+End of LogType:stdout
+***********************************************************************
+
+Container: container_1747819120663_0001_01_000006 on n1166_36773
+LogAggregationType: AGGREGATED
+================================================================
+LogType:stdout
+LogLastModifiedTime:ons maj 21 11:22:53 +0200 2025
+LogLength:0
+LogContents:
+
+End of LogType:stdout
+***********************************************************************
+
+Container: container_1747819120663_0001_01_000004 on n1166_36773
+LogAggregationType: AGGREGATED
+================================================================
+LogType:stdout
+LogLastModifiedTime:ons maj 21 11:22:53 +0200 2025
+LogLength:0
+LogContents:
+
+End of LogType:stdout
+***********************************************************************
+
+Container: container_1747819120663_0001_01_000010 on n1166_36773
+LogAggregationType: AGGREGATED
+================================================================
+LogType:stdout
+LogLastModifiedTime:ons maj 21 11:22:53 +0200 2025
+LogLength:0
+LogContents:
+
+End of LogType:stdout
+***********************************************************************
+
+Container: container_1747819120663_0001_01_000008 on n1166_36773
+LogAggregationType: AGGREGATED
+================================================================
+LogType:stdout
+LogLastModifiedTime:ons maj 21 11:22:53 +0200 2025
+LogLength:0
+LogContents:
+
+End of LogType:stdout
+***********************************************************************
+
+Container: container_1747819120663_0001_01_000002 on n1171_42453
+LogAggregationType: AGGREGATED
+================================================================
+LogType:stdout
+LogLastModifiedTime:ons maj 21 11:22:53 +0200 2025
+LogLength:0
+LogContents:
+
+End of LogType:stdout
+***********************************************************************
+
+Container: container_1747819120663_0001_01_000007 on n1171_42453
+LogAggregationType: AGGREGATED
+================================================================
+LogType:stdout
+LogLastModifiedTime:ons maj 21 11:22:53 +0200 2025
+LogLength:0
+LogContents:
+
+End of LogType:stdout
+***********************************************************************
+
+Container: container_1747819120663_0001_01_000005 on n1171_42453
+LogAggregationType: AGGREGATED
+================================================================
+LogType:stdout
+LogLastModifiedTime:ons maj 21 11:22:53 +0200 2025
+LogLength:0
+LogContents:
+
+End of LogType:stdout
+***********************************************************************
+
+Container: container_1747819120663_0001_01_000009 on n1171_42453
+LogAggregationType: AGGREGATED
+================================================================
+LogType:stdout
+LogLastModifiedTime:ons maj 21 11:22:53 +0200 2025
+LogLength:0
+LogContents:
+
+End of LogType:stdout
+***********************************************************************
+
+copyToLocal: `BDA/output_predictions': No such file or directory
+#### HPC HADOOP WRAPPER: STOPPING YARN
+#### HPC HADOOP WRAPPER: RUNNING STOP-DFS
+#### HPC HADOOP WRAPPER: HADOOP SHUTDOWN FINISHED
+END AT: Wed May 21 11:23:06 AM CEST 2025
